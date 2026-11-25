@@ -1,0 +1,723 @@
+{
+ "n": 3027,
+ "sub_y": 880,
+ "planos": [
+  {
+   "a": 0,
+   "b": 641,
+   "s": 1.0,
+   "oy": 0.2,
+   "desde": 0
+  },
+  {
+   "a": 641,
+   "b": 1195,
+   "s": 1.0,
+   "oy": 0.2,
+   "desde": 641
+  },
+  {
+   "a": 1195,
+   "b": 1465,
+   "s": 1.0,
+   "oy": 0.2,
+   "desde": 1195
+  },
+  {
+   "a": 1465,
+   "b": 1842,
+   "s": 1.0,
+   "oy": 0.2,
+   "desde": 1465
+  },
+  {
+   "a": 1842,
+   "b": 2344,
+   "s": 1.0,
+   "oy": 0.2,
+   "desde": 1842
+  },
+  {
+   "a": 2344,
+   "b": 2595,
+   "s": 1.0,
+   "oy": 0.2,
+   "desde": 2344
+  },
+  {
+   "a": 2595,
+   "b": 3027,
+   "s": 1.0,
+   "oy": 0.2,
+   "desde": 2595
+  }
+ ],
+ "broll": [
+  {
+   "a": 192,
+   "b": 318,
+   "src": "miedo.png",
+   "tipo": "foto",
+   "desde": 0,
+   "z0": 1.0,
+   "z1": 1.0945,
+   "fx": 0.5,
+   "fy": 0.45,
+   "entra": "fundido",
+   "luz": 1
+  },
+  {
+   "a": 318,
+   "b": 454,
+   "src": "perfecto2.png",
+   "tipo": "foto",
+   "desde": 0,
+   "z0": 1.0,
+   "z1": 1.1017,
+   "fx": 0.5,
+   "fy": 0.4,
+   "entra": "fundido",
+   "luz": 1
+  },
+  {
+   "a": 454,
+   "b": 641,
+   "src": "escenario.png",
+   "tipo": "foto",
+   "desde": 0,
+   "z0": 1.0,
+   "z1": 1.1404,
+   "fx": 0.5,
+   "fy": 0.28,
+   "entra": "fundido",
+   "luz": 1
+  },
+  {
+   "a": 1026,
+   "b": 1195,
+   "src": "trabado.png",
+   "tipo": "foto",
+   "desde": 0,
+   "z0": 1.0,
+   "z1": 1.1269,
+   "fx": 0.55,
+   "fy": 0.3,
+   "entra": "fundido",
+   "luz": 1
+  },
+  {
+   "a": 1320,
+   "b": 1465,
+   "src": "nunca.png",
+   "tipo": "foto",
+   "desde": 0,
+   "z0": 1.0,
+   "z1": 1.1089,
+   "fx": 0.5,
+   "fy": 0.4,
+   "entra": "fundido",
+   "luz": 1
+  },
+  {
+   "a": 1667,
+   "b": 1842,
+   "src": "conferencia.png",
+   "tipo": "foto",
+   "desde": 0,
+   "z0": 1.0,
+   "z1": 1.13095,
+   "fx": 0.5,
+   "fy": 0.55,
+   "entra": "fundido",
+   "luz": 1
+  },
+  {
+   "a": 2102,
+   "b": 2212,
+   "src": "politico.png",
+   "tipo": "foto",
+   "desde": 0,
+   "z0": 1.0,
+   "z1": 1.08235,
+   "fx": 0.6,
+   "fy": 0.35,
+   "entra": "fundido",
+   "luz": 1
+  },
+  {
+   "a": 2212,
+   "b": 2344,
+   "src": "nada.png",
+   "tipo": "foto",
+   "desde": 0,
+   "z0": 1.0,
+   "z1": 1.0990000000000002,
+   "fx": 0.5,
+   "fy": 0.55,
+   "entra": "fundido",
+   "luz": 1
+  },
+  {
+   "a": 2422,
+   "b": 2595,
+   "src": "publico.png",
+   "tipo": "foto",
+   "desde": 0,
+   "z0": 1.0,
+   "z1": 1.1296000000000002,
+   "fx": 0.5,
+   "fy": 0.6,
+   "entra": "fundido",
+   "luz": 1.35
+  }
+ ],
+ "oscuro": [],
+ "trans": [],
+ "fundido": 8,
+ "subs": [
+  {
+   "a": 116,
+   "b": 160,
+   "txt": "sáquense eso de",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 160,
+   "b": 190,
+   "txt": "la cabeza",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 190,
+   "b": 239,
+   "txt": "Muchas veces nos",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 239,
+   "b": 284,
+   "txt": "cuesta hablar en",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 284,
+   "b": 316,
+   "txt": "público porque",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 316,
+   "b": 354,
+   "txt": "pensamos que",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 354,
+   "b": 383,
+   "txt": "tenemos que ser",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 383,
+   "b": 414,
+   "txt": "perfectos",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 414,
+   "b": 444,
+   "txt": "porque si veo",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 444,
+   "b": 474,
+   "txt": "a un speaker",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 474,
+   "b": 500,
+   "txt": "digo no",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 500,
+   "b": 525,
+   "txt": "mirá cómo habla",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 525,
+   "b": 556,
+   "txt": "ese tipo",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 556,
+   "b": 580,
+   "txt": "No",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 580,
+   "b": 605,
+   "txt": "yo estoy muy",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 605,
+   "b": 642,
+   "txt": "lejos",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 642,
+   "b": 677,
+   "txt": "Todos nosotros nos",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 677,
+   "b": 711,
+   "txt": "pasa un poco",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 711,
+   "b": 759,
+   "txt": "esto de",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 759,
+   "b": 777,
+   "txt": "yo sé que",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 777,
+   "b": 818,
+   "txt": "tengo valor",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 818,
+   "b": 858,
+   "txt": "pero me cuesta",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 858,
+   "b": 876,
+   "txt": "comunicarlo",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 876,
+   "b": 938,
+   "txt": "Yo sé que",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 938,
+   "b": 998,
+   "txt": "tengo algo para",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 998,
+   "b": 1024,
+   "txt": "decir",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1024,
+   "b": 1067,
+   "txt": "pero no encuentro",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1067,
+   "b": 1092,
+   "txt": "la forma de",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1092,
+   "b": 1120,
+   "txt": "articular las",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1120,
+   "b": 1144,
+   "txt": "ideas",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1144,
+   "b": 1193,
+   "txt": "Me pongo nervioso",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1193,
+   "b": 1221,
+   "txt": "me trabo",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1221,
+   "b": 1236,
+   "txt": "No",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1236,
+   "b": 1281,
+   "txt": "la próxima lo",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1281,
+   "b": 1304,
+   "txt": "voy a hacer",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1304,
+   "b": 1320,
+   "txt": "mejor",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1320,
+   "b": 1344,
+   "txt": "Y la próxima",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1344,
+   "b": 1382,
+   "txt": "nunca llega",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1382,
+   "b": 1407,
+   "txt": "Y de repente",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1407,
+   "b": 1422,
+   "txt": "bueno",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1422,
+   "b": 1464,
+   "txt": "nada",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1464,
+   "b": 1479,
+   "txt": "No hay que",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1479,
+   "b": 1521,
+   "txt": "hablar perfecto",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1521,
+   "b": 1577,
+   "txt": "hay que saber",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1577,
+   "b": 1615,
+   "txt": "comunicarnos",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1676,
+   "b": 1710,
+   "txt": "Y ser comunicador",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1710,
+   "b": 1745,
+   "txt": "no significa ser",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1745,
+   "b": 1769,
+   "txt": "speaker",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1769,
+   "b": 1809,
+   "txt": "conferencista o",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1809,
+   "b": 1840,
+   "txt": "algo del estilo",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1840,
+   "b": 1898,
+   "txt": "Significa yo sé",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1898,
+   "b": 1959,
+   "txt": "expresarme a mi",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1959,
+   "b": 1983,
+   "txt": "manera",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 1983,
+   "b": 2020,
+   "txt": "pero bien",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2020,
+   "b": 2064,
+   "txt": "No significa ser",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2064,
+   "b": 2100,
+   "txt": "elocuente",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2100,
+   "b": 2121,
+   "txt": "Elocuentes son",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2121,
+   "b": 2136,
+   "txt": "esos",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2136,
+   "b": 2188,
+   "txt": "los políticos",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2188,
+   "b": 2210,
+   "txt": "por ejemplo",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2210,
+   "b": 2235,
+   "txt": "que te pueden",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2235,
+   "b": 2266,
+   "txt": "decir nada",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2266,
+   "b": 2308,
+   "txt": "diciéndolo muy",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2308,
+   "b": 2345,
+   "txt": "lindo",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2345,
+   "b": 2375,
+   "txt": "Significa saber",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2375,
+   "b": 2406,
+   "txt": "articular mis",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2406,
+   "b": 2432,
+   "txt": "ideas",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2432,
+   "b": 2475,
+   "txt": "saber transmitir",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2475,
+   "b": 2537,
+   "txt": "autoridad y hacer",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2537,
+   "b": 2561,
+   "txt": "que la gente",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2561,
+   "b": 2593,
+   "txt": "nos recuerde",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2593,
+   "b": 2630,
+   "txt": "Y eso se",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2630,
+   "b": 2666,
+   "txt": "puede aprender",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2666,
+   "b": 2696,
+   "txt": "créanme",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2696,
+   "b": 2732,
+   "txt": "Si aplican esto",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2732,
+   "b": 2757,
+   "txt": "en su día",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2757,
+   "b": 2777,
+   "txt": "a día",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2777,
+   "b": 2817,
+   "txt": "porque de verdad",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2817,
+   "b": 2837,
+   "txt": "en el día",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2837,
+   "b": 2852,
+   "txt": "a día lo",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2852,
+   "b": 2887,
+   "txt": "pueden aplicar",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2958,
+   "b": 2989,
+   "txt": "en su manera",
+   "color": "#FBFBFD"
+  },
+  {
+   "a": 2989,
+   "b": 3027,
+   "txt": "de comunicar",
+   "color": "#FBFBFD"
+  }
+ ],
+ "tipeos": [
+  {
+   "a": 0,
+   "b": 118,
+   "txt": "NO ES HABLAR PERFECTO"
+  }
+ ],
+ "grande": {
+  "a": 1618,
+  "b": 1675,
+  "txt": "Y PUNTO."
+ },
+ "enfasis": {
+  "a": 2887,
+  "b": 2960,
+  "renglones": [
+   [
+    {
+     "txt": "VAN",
+     "f": 0
+    },
+    {
+     "txt": "A",
+     "f": 18
+    },
+    {
+     "txt": "VER",
+     "f": 25
+    },
+    {
+     "txt": "UN",
+     "f": 29
+    }
+   ],
+   [
+    {
+     "txt": "GRAN",
+     "f": 36
+    },
+    {
+     "txt": "CAMBIO.",
+     "f": 52
+    }
+   ]
+  ]
+ }
+}

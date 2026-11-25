@@ -1,0 +1,892 @@
+[
+ {
+  "word": "Coach,",
+  "start": 0.08,
+  "end": 0.32
+ },
+ {
+  "word": "consultor,",
+  "start": 0.36,
+  "end": 0.78
+ },
+ {
+  "word": "infoproductor,",
+  "start": 0.8,
+  "end": 1.48
+ },
+ {
+  "word": "si",
+  "start": 1.76,
+  "end": 1.84
+ },
+ {
+  "word": "hoy",
+  "start": 1.92,
+  "end": 2.04
+ },
+ {
+  "word": "estás",
+  "start": 2.1,
+  "end": 2.36
+ },
+ {
+  "word": "haciendo",
+  "start": 2.38,
+  "end": 2.66
+ },
+ {
+  "word": "tus",
+  "start": 2.72,
+  "end": 2.86
+ },
+ {
+  "word": "anuncios,",
+  "start": 2.9,
+  "end": 3.45
+ },
+ {
+  "word": "escribes,",
+  "start": 3.66,
+  "end": 4.24
+ },
+ {
+  "word": "editas",
+  "start": 4.3,
+  "end": 4.78
+ },
+ {
+  "word": "y",
+  "start": 4.84,
+  "end": 4.88
+ },
+ {
+  "word": "los",
+  "start": 4.88,
+  "end": 5.0
+ },
+ {
+  "word": "lanzas",
+  "start": 5.02,
+  "end": 5.34
+ },
+ {
+  "word": "tú,",
+  "start": 5.38,
+  "end": 5.72
+ },
+ {
+  "word": "déjame",
+  "start": 5.8,
+  "end": 6.04
+ },
+ {
+  "word": "hacerlos",
+  "start": 6.04,
+  "end": 6.38
+ },
+ {
+  "word": "yo",
+  "start": 6.56,
+  "end": 6.64
+ },
+ {
+  "word": "por",
+  "start": 6.7,
+  "end": 6.84
+ },
+ {
+  "word": "ti.",
+  "start": 6.88,
+  "end": 7.06
+ },
+ {
+  "word": "tú",
+  "start": 7.12,
+  "end": 7.2
+ },
+ {
+  "word": "dedícate",
+  "start": 7.36,
+  "end": 7.72
+ },
+ {
+  "word": "a",
+  "start": 7.72,
+  "end": 7.76
+ },
+ {
+  "word": "tus",
+  "start": 7.76,
+  "end": 7.88
+ },
+ {
+  "word": "clientes",
+  "start": 7.88,
+  "end": 8.38
+ },
+ {
+  "word": "y",
+  "start": 8.56,
+  "end": 8.64
+ },
+ {
+  "word": "yo",
+  "start": 8.64,
+  "end": 8.74
+ },
+ {
+  "word": "me",
+  "start": 8.76,
+  "end": 8.86
+ },
+ {
+  "word": "voy",
+  "start": 8.88,
+  "end": 8.94
+ },
+ {
+  "word": "a",
+  "start": 8.94,
+  "end": 8.98
+ },
+ {
+  "word": "dedicar",
+  "start": 8.98,
+  "end": 9.34
+ },
+ {
+  "word": "a",
+  "start": 9.58,
+  "end": 9.66
+ },
+ {
+  "word": "poder",
+  "start": 9.66,
+  "end": 10.05
+ },
+ {
+  "word": "hacer",
+  "start": 10.16,
+  "end": 10.4
+ },
+ {
+  "word": "tus",
+  "start": 10.44,
+  "end": 10.56
+ },
+ {
+  "word": "guiones,",
+  "start": 10.6,
+  "end": 11.17
+ },
+ {
+  "word": "editar",
+  "start": 11.24,
+  "end": 11.56
+ },
+ {
+  "word": "tus",
+  "start": 11.6,
+  "end": 11.72
+ },
+ {
+  "word": "videos",
+  "start": 11.72,
+  "end": 12.28
+ },
+ {
+  "word": "configurar",
+  "start": 12.34,
+  "end": 12.72
+ },
+ {
+  "word": "tus",
+  "start": 12.76,
+  "end": 12.88
+ },
+ {
+  "word": "campañas",
+  "start": 12.9,
+  "end": 13.4
+ },
+ {
+  "word": "e",
+  "start": 13.5,
+  "end": 13.54
+ },
+ {
+  "word": "implementar",
+  "start": 13.54,
+  "end": 13.98
+ },
+ {
+  "word": "una",
+  "start": 14.0,
+  "end": 14.1
+ },
+ {
+  "word": "estrategia",
+  "start": 14.1,
+  "end": 14.58
+ },
+ {
+  "word": "que",
+  "start": 14.78,
+  "end": 14.86
+ },
+ {
+  "word": "me",
+  "start": 14.86,
+  "end": 14.9
+ },
+ {
+  "word": "ha",
+  "start": 14.9,
+  "end": 14.98
+ },
+ {
+  "word": "permitido",
+  "start": 14.98,
+  "end": 15.4
+ },
+ {
+  "word": "escalar",
+  "start": 15.44,
+  "end": 15.72
+ },
+ {
+  "word": "a",
+  "start": 15.74,
+  "end": 15.8
+ },
+ {
+  "word": "más",
+  "start": 15.8,
+  "end": 15.9
+ },
+ {
+  "word": "de",
+  "start": 15.9,
+  "end": 15.98
+ },
+ {
+  "word": "50",
+  "start": 16.04,
+  "end": 16.52
+ },
+ {
+  "word": "negocios",
+  "start": 16.56,
+  "end": 17.06
+ },
+ {
+  "word": "de",
+  "start": 17.08,
+  "end": 17.16
+ },
+ {
+  "word": "servicios,",
+  "start": 17.22,
+  "end": 17.84
+ },
+ {
+  "word": "coaching",
+  "start": 17.92,
+  "end": 18.38
+ },
+ {
+  "word": "y",
+  "start": 18.46,
+  "end": 18.54
+ },
+ {
+  "word": "consultoría",
+  "start": 18.54,
+  "end": 19.16
+ },
+ {
+  "word": "en",
+  "start": 19.44,
+  "end": 19.52
+ },
+ {
+  "word": "Latinoamérica,",
+  "start": 19.54,
+  "end": 20.16
+ },
+ {
+  "word": "Europa",
+  "start": 20.34,
+  "end": 20.66
+ },
+ {
+  "word": "y",
+  "start": 20.7,
+  "end": 20.78
+ },
+ {
+  "word": "Estados",
+  "start": 20.78,
+  "end": 21.12
+ },
+ {
+  "word": "Unidos",
+  "start": 21.12,
+  "end": 21.38
+ },
+ {
+  "word": "Y",
+  "start": 21.4,
+  "end": 21.46
+ },
+ {
+  "word": "en",
+  "start": 21.46,
+  "end": 21.54
+ },
+ {
+  "word": "menos",
+  "start": 21.54,
+  "end": 21.72
+ },
+ {
+  "word": "de",
+  "start": 21.74,
+  "end": 21.82
+ },
+ {
+  "word": "14",
+  "start": 21.84,
+  "end": 22.28
+ },
+ {
+  "word": "días",
+  "start": 22.32,
+  "end": 22.48
+ },
+ {
+  "word": "vamos",
+  "start": 22.52,
+  "end": 22.7
+ },
+ {
+  "word": "a",
+  "start": 22.72,
+  "end": 22.76
+ },
+ {
+  "word": "poder",
+  "start": 22.76,
+  "end": 22.94
+ },
+ {
+  "word": "implementar",
+  "start": 22.98,
+  "end": 23.54
+ },
+ {
+  "word": "esta",
+  "start": 23.68,
+  "end": 23.84
+ },
+ {
+  "word": "estrategia",
+  "start": 23.86,
+  "end": 24.3
+ },
+ {
+  "word": "en",
+  "start": 24.36,
+  "end": 24.44
+ },
+ {
+  "word": "tu",
+  "start": 24.48,
+  "end": 24.56
+ },
+ {
+  "word": "negocio.",
+  "start": 24.62,
+  "end": 25.16
+ },
+ {
+  "word": "Porque",
+  "start": 25.17,
+  "end": 25.43
+ },
+ {
+  "word": "delegar",
+  "start": 25.57,
+  "end": 25.91
+ },
+ {
+  "word": "la",
+  "start": 25.95,
+  "end": 26.03
+ },
+ {
+  "word": "operación",
+  "start": 26.03,
+  "end": 26.53
+ },
+ {
+  "word": "a",
+  "start": 26.61,
+  "end": 26.69
+ },
+ {
+  "word": "un",
+  "start": 26.69,
+  "end": 26.78
+ },
+ {
+  "word": "equipo",
+  "start": 26.79,
+  "end": 27.03
+ },
+ {
+  "word": "de",
+  "start": 27.05,
+  "end": 27.13
+ },
+ {
+  "word": "expertos",
+  "start": 27.15,
+  "end": 27.78
+ },
+ {
+  "word": "es",
+  "start": 27.97,
+  "end": 28.05
+ },
+ {
+  "word": "lo",
+  "start": 28.07,
+  "end": 28.15
+ },
+ {
+  "word": "que",
+  "start": 28.17,
+  "end": 28.29
+ },
+ {
+  "word": "te",
+  "start": 28.29,
+  "end": 28.37
+ },
+ {
+  "word": "va",
+  "start": 28.37,
+  "end": 28.45
+ },
+ {
+  "word": "a",
+  "start": 28.47,
+  "end": 28.51
+ },
+ {
+  "word": "permitir",
+  "start": 28.51,
+  "end": 28.93
+ },
+ {
+  "word": "poder",
+  "start": 28.99,
+  "end": 29.21
+ },
+ {
+  "word": "escalar",
+  "start": 29.23,
+  "end": 29.59
+ },
+ {
+  "word": "a",
+  "start": 29.69,
+  "end": 29.77
+ },
+ {
+  "word": "más",
+  "start": 29.77,
+  "end": 29.89
+ },
+ {
+  "word": "de",
+  "start": 29.91,
+  "end": 29.97
+ },
+ {
+  "word": "200",
+  "start": 29.97,
+  "end": 30.45
+ },
+ {
+  "word": "mil",
+  "start": 30.51,
+  "end": 30.63
+ },
+ {
+  "word": "dólares",
+  "start": 30.65,
+  "end": 30.89
+ },
+ {
+  "word": "al",
+  "start": 30.95,
+  "end": 31.03
+ },
+ {
+  "word": "mes",
+  "start": 31.07,
+  "end": 31.25
+ },
+ {
+  "word": "como",
+  "start": 31.39,
+  "end": 31.55
+ },
+ {
+  "word": "lo",
+  "start": 31.61,
+  "end": 31.67
+ },
+ {
+  "word": "hemos",
+  "start": 31.67,
+  "end": 31.85
+ },
+ {
+  "word": "hecho",
+  "start": 31.89,
+  "end": 32.07
+ },
+ {
+  "word": "con",
+  "start": 32.13,
+  "end": 32.25
+ },
+ {
+  "word": "más",
+  "start": 32.27,
+  "end": 32.39
+ },
+ {
+  "word": "de",
+  "start": 32.43,
+  "end": 32.51
+ },
+ {
+  "word": "10",
+  "start": 32.61,
+  "end": 32.79
+ },
+ {
+  "word": "negocios.",
+  "start": 32.85,
+  "end": 33.38
+ },
+ {
+  "word": "Y",
+  "start": 33.49,
+  "end": 33.55
+ },
+ {
+  "word": "si",
+  "start": 33.55,
+  "end": 33.63
+ },
+ {
+  "word": "tú",
+  "start": 33.67,
+  "end": 33.75
+ },
+ {
+  "word": "también",
+  "start": 33.79,
+  "end": 34.1
+ },
+ {
+  "word": "quieres",
+  "start": 34.11,
+  "end": 34.35
+ },
+ {
+  "word": "escalar",
+  "start": 34.37,
+  "end": 34.73
+ },
+ {
+  "word": "con",
+  "start": 34.95,
+  "end": 35.07
+ },
+ {
+  "word": "una",
+  "start": 35.09,
+  "end": 35.21
+ },
+ {
+  "word": "agencia",
+  "start": 35.21,
+  "end": 35.51
+ },
+ {
+  "word": "que",
+  "start": 35.55,
+  "end": 35.67
+ },
+ {
+  "word": "se",
+  "start": 35.67,
+  "end": 35.75
+ },
+ {
+  "word": "dedique",
+  "start": 35.77,
+  "end": 36.07
+ },
+ {
+  "word": "100%",
+  "start": 36.27,
+  "end": 37.11
+ },
+ {
+  "word": "a",
+  "start": 37.29,
+  "end": 37.35
+ },
+ {
+  "word": "escalar",
+  "start": 37.35,
+  "end": 37.65
+ },
+ {
+  "word": "tus",
+  "start": 37.69,
+  "end": 37.81
+ },
+ {
+  "word": "anuncios,",
+  "start": 37.87,
+  "end": 38.38
+ },
+ {
+  "word": "haz",
+  "start": 38.55,
+  "end": 38.71
+ },
+ {
+  "word": "clic",
+  "start": 38.75,
+  "end": 38.93
+ },
+ {
+  "word": "acá",
+  "start": 38.95,
+  "end": 39.07
+ },
+ {
+  "word": "abajo",
+  "start": 39.07,
+  "end": 39.37
+ },
+ {
+  "word": "y",
+  "start": 39.47,
+  "end": 39.53
+ },
+ {
+  "word": "agenda",
+  "start": 39.53,
+  "end": 39.83
+ },
+ {
+  "word": "una",
+  "start": 39.85,
+  "end": 39.95
+ },
+ {
+  "word": "asesoría",
+  "start": 39.95,
+  "end": 40.43
+ },
+ {
+  "word": "100%",
+  "start": 40.61,
+  "end": 41.07
+ },
+ {
+  "word": "gratuita",
+  "start": 41.09,
+  "end": 41.49
+ },
+ {
+  "word": "en",
+  "start": 41.57,
+  "end": 41.63
+ },
+ {
+  "word": "donde",
+  "start": 41.63,
+  "end": 41.79
+ },
+ {
+  "word": "te",
+  "start": 41.83,
+  "end": 41.91
+ },
+ {
+  "word": "vamos",
+  "start": 41.95,
+  "end": 42.19
+ },
+ {
+  "word": "a",
+  "start": 42.29,
+  "end": 42.37
+ },
+ {
+  "word": "decir",
+  "start": 42.59,
+  "end": 42.87
+ },
+ {
+  "word": "si",
+  "start": 42.93,
+  "end": 43.01
+ },
+ {
+  "word": "podemos",
+  "start": 43.07,
+  "end": 43.33
+ },
+ {
+  "word": "trabajar",
+  "start": 43.37,
+  "end": 43.73
+ },
+ {
+  "word": "juntos",
+  "start": 43.77,
+  "end": 44.23
+ },
+ {
+  "word": "y",
+  "start": 44.49,
+  "end": 44.57
+ },
+ {
+  "word": "qué",
+  "start": 44.77,
+  "end": 44.89
+ },
+ {
+  "word": "es",
+  "start": 44.93,
+  "end": 45.01
+ },
+ {
+  "word": "lo",
+  "start": 45.03,
+  "end": 45.11
+ },
+ {
+  "word": "que",
+  "start": 45.13,
+  "end": 45.23
+ },
+ {
+  "word": "más",
+  "start": 45.23,
+  "end": 45.35
+ },
+ {
+  "word": "te",
+  "start": 45.35,
+  "end": 45.43
+ },
+ {
+  "word": "conviene",
+  "start": 45.45,
+  "end": 45.77
+ },
+ {
+  "word": "para",
+  "start": 45.81,
+  "end": 45.99
+ },
+ {
+  "word": "tus",
+  "start": 46.01,
+  "end": 46.14
+ },
+ {
+  "word": "campañas.",
+  "start": 46.17,
+  "end": 46.79
+ },
+ {
+  "word": "Así",
+  "start": 47.21,
+  "end": 47.37
+ },
+ {
+  "word": "que",
+  "start": 47.41,
+  "end": 47.53
+ },
+ {
+  "word": "si",
+  "start": 47.53,
+  "end": 47.61
+ },
+ {
+  "word": "quieres",
+  "start": 47.63,
+  "end": 47.83
+ },
+ {
+  "word": "saber,",
+  "start": 47.87,
+  "end": 48.11
+ },
+ {
+  "word": "haz",
+  "start": 48.31,
+  "end": 48.45
+ },
+ {
+  "word": "clic",
+  "start": 48.49,
+  "end": 48.67
+ },
+ {
+  "word": "acá",
+  "start": 48.71,
+  "end": 48.83
+ },
+ {
+  "word": "abajo",
+  "start": 48.85,
+  "end": 49.13
+ },
+ {
+  "word": "y",
+  "start": 49.41,
+  "end": 49.47
+ },
+ {
+  "word": "nos",
+  "start": 49.47,
+  "end": 49.61
+ },
+ {
+  "word": "estamos",
+  "start": 49.61,
+  "end": 49.83
+ },
+ {
+  "word": "viendo.",
+  "start": 49.87,
+  "end": 50.22
+ }
+]

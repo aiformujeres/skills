@@ -1,0 +1,169 @@
+{
+ "f0": 0,
+ "dur": 204,
+ "global": true,
+ "t": {
+  "ic": [
+   2,
+   9,
+   19
+  ],
+  "icSale": 40,
+  "abre": [
+   -8,
+   10
+  ],
+  "cierra": [
+   30,
+   39
+  ],
+  "bn": 41,
+  "aleja": 43,
+  "ventana": 57,
+  "borrador": 70,
+  "atras": 84,
+  "guion": 86,
+  "edicion": 103,
+  "arrastra": 105,
+  "publicar": 120,
+  "clicPub": 123,
+  "tu": 129,
+  "golpe": 137,
+  "agencia": 157,
+  "gira": [
+   157,
+   160,
+   163
+  ],
+  "salen": [
+   168,
+   169,
+   171
+  ],
+  "vc": [
+   172,
+   175,
+   178
+  ],
+  "titulo": 189,
+  "tituloSale": 196,
+  "aPC": 196
+ },
+ "efectos": [
+  {
+   "en": "ic.0",
+   "sfx": "nota_do",
+   "db": -9
+  },
+  {
+   "en": "ic.1",
+   "sfx": "pop_burbuja",
+   "db": -16
+  },
+  {
+   "en": "ic.2",
+   "sfx": "clic_burbuja",
+   "db": -17
+  },
+  {
+   "en": "cierra.1",
+   "sfx": "impacto_zoom",
+   "db": -12
+  },
+  {
+   "en": "ventana",
+   "mas": -1,
+   "sfx": "whoosh_aire",
+   "db": -14
+  },
+  {
+   "en": "borrador",
+   "sfx": "clic_check",
+   "db": -16
+  },
+  {
+   "en": "guion",
+   "sfx": "tecleo_celular",
+   "db": -16
+  },
+  {
+   "en": "edicion",
+   "sfx": "pop_duro",
+   "db": -18
+  },
+  {
+   "en": "arrastra",
+   "sfx": "clic_select",
+   "db": -16
+  },
+  {
+   "en": "publicar",
+   "sfx": "pop_burbuja",
+   "db": -17
+  },
+  {
+   "en": "clicPub",
+   "sfx": "clic_select",
+   "db": -15
+  },
+  {
+   "en": "golpe",
+   "sfx": "impacto_whoosh",
+   "db": -10
+  },
+  {
+   "en": "agencia",
+   "sfx": "clic_burbuja",
+   "db": -16
+  },
+  {
+   "en": "gira.0",
+   "mas": 4,
+   "sfx": "nota_do",
+   "db": -11
+  },
+  {
+   "en": "gira.1",
+   "mas": 4,
+   "sfx": "nota_mi",
+   "db": -11
+  },
+  {
+   "en": "gira.2",
+   "mas": 4,
+   "sfx": "nota_sol",
+   "db": -10
+  },
+  {
+   "en": "salen.0",
+   "sfx": "whoosh_rapido",
+   "db": -17
+  },
+  {
+   "en": "vc.0",
+   "sfx": "pop_burbuja",
+   "db": -18
+  },
+  {
+   "en": "vc.1",
+   "sfx": "clic_check",
+   "db": -19
+  },
+  {
+   "en": "vc.2",
+   "sfx": "pop_duro",
+   "db": -18
+  },
+  {
+   "en": "titulo",
+   "sfx": "nota_do5",
+   "db": -7
+  },
+  {
+   "en": "titulo",
+   "sfx": "impacto_grave",
+   "db": -13
+  }
+ ],
+ "_nota": "vuelta 2: golpes (tope 7) = nota_do, impacto_zoom, whoosh_aire, impacto_whoosh, nota_mi, nota_sol+impacto_grave. El resto son sonidos chicos por acción a -15..-19 (no cuentan en el tope), variando efecto y nivel; nunca dos iguales seguidos. Vuelta 3: giro de las tarjetas 157/160/163 con nota_do/mi/sol a los 90° (161/164/167); CLIENTES con nota_do5."
+}

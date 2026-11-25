@@ -1,0 +1,7 @@
+2. Común y aprobado: corte con el motor Heras (5 de 8), `chequear_cortes.py` (7 de 8), -14 LUFS (8 de 8), música 13,5-15,5 LU con hook mudo (6 de 7), zona x 65-1015, y 270-1248 (6 de 8), H.264 + copia para el celular.
+3. Base por parte: voz `heras.py`; mezcla `v2_mezcla_tramo.py`; música `musica.py` a 15,5 LU; efectos banco de Tiago; HDR bloque de `casaubon/scripts/base.py`; subtítulo `Subtitulos.tsx`; zona `zona.ts`; salida pasos 5-6 de `render.sh`; control `chequear_cortes.py` + `control.py` + pares.
+5. Deuda grande: convertir HDR en código en 7 de 8, etiquetar bt709 en 6 de 8 y sacar el loudnorm dinámico de Inmenta.
+7. Piezas visuales aprobadas para reusar: palabra gigante detrás de la cabeza (Heras B2, Tiago `TituloGigante` + `PlanoAbierto`), tarjetas de vidrio 3D, placa final, píldora, cursor y láminas (Tiago), objetos 3D con cámara que viaja (Gael `kit3d`), recorte con Vision.
+8. Descartado: cabeza saliendo del recuadro (Heras B), luz de borde, bokeh y grano (Tiago v2), cara redibujada por IA (Inmenta), loudnorm dinámico, limpieza fuerte de voz (Loidi v6), brillo en todo el blanco (Gael v2).
+9. Siempre de cero: el plan frase por frase, los gráficos propios del creador y el color de un cliente nuevo (`base.cube` es solo del cliente).
+10. Falta: una plantilla de proyecto (Remotion + motor + mezcla + control) sin rutas del 06 del cliente, y una función HDR común que todos importen.

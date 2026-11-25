@@ -1,0 +1,17 @@
+{
+  "f0": 354,
+  "dur": 121,
+  "t": {"titulo": 16, "achica": 31, "gira": 39, "giraFin": 52, "vuelve": 55, "vuelveFin": 62, "ic": [62, 76, 91], "icSale": 106, "corte": 110},
+  "efectos": [
+    {"en": "titulo", "sfx": "nota_do5", "db": -6},
+    {"en": "titulo", "sfx": "impacto_zoom", "db": -12},
+    {"en": "achica", "sfx": "whoosh_barrido", "db": -11},
+    {"en": "gira", "mas": 1, "sfx": "brillo_whoosh", "db": -10},
+    {"en": "giraFin", "mas": -6, "sfx": "nota_sol", "db": -9},
+    {"en": "vuelve", "sfx": "whoosh_rapido", "db": -12},
+    {"en": "ic.0", "sfx": "nota_do", "db": -8},
+    {"en": "ic.1", "sfx": "nota_mi", "db": -8},
+    {"en": "ic.2", "sfx": "nota_sol", "db": -8},
+    {"en": "icSale", "sfx": "whoosh_aire", "db": -14}
+  ]
+}

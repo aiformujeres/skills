@@ -1,0 +1,455 @@
+{
+ "_": "Un ejemplo ya armado por grafico (composicion Catalogo). Mismo formato que datos.json: tiempos en cuadros (f).",
+ "pizarras": [
+  {
+   "ini": -300,
+   "fin": 100000,
+   "kicker": "Qué es y cómo funciona",
+   "titulo": [
+    "¿Qué es el interés",
+    "compuesto?"
+   ],
+   "grafico": {
+    "tipo": "flujo",
+    "pasos": [
+     {
+      "titulo": "Invertir",
+      "sub": "la capital",
+      "icono": "monedas",
+      "f": -200
+     },
+     {
+      "titulo": "Rendimiento",
+      "sub": "en un periodo",
+      "icono": "sube",
+      "f": -200
+     },
+     {
+      "titulo": "Reinvertir",
+      "sub": "capital + rendimiento",
+      "icono": "ciclo",
+      "f": -200
+     }
+    ],
+    "grupo": {
+     "desde": 0,
+     "hasta": 1,
+     "texto": "capital + rendimiento",
+     "f": -200
+    },
+    "vuelta": {
+     "texto": "y vuelve a generar intereses",
+     "f": -200
+    }
+   },
+   "remate": {
+    "palabras": [
+     [
+      "=",
+      -200
+     ],
+     [
+      "intereses",
+      -200
+     ],
+     [
+      "sobre",
+      -200
+     ],
+     [
+      "los",
+      -200
+     ],
+     [
+      "intereses",
+      -200
+     ],
+     [
+      "previos",
+      -200
+     ]
+    ],
+    "acento_desde": 3
+   }
+  },
+  {
+   "ini": -300,
+   "fin": 100000,
+   "kicker": "El método",
+   "titulo": [
+    "Cinco pasos",
+    "para empezar"
+   ],
+   "grafico": {
+    "tipo": "flujo",
+    "disposicion": "columna",
+    "pasos": [
+     {
+      "titulo": "Definir la meta",
+      "sub": "cuánto y para cuándo",
+      "icono": "meta",
+      "f": -200
+     },
+     {
+      "titulo": "Armar un fondo",
+      "sub": "de emergencia",
+      "icono": "dinero",
+      "f": -200
+     },
+     {
+      "titulo": "Elegir dónde invertir",
+      "sub": "según el plazo",
+      "icono": "barras",
+      "f": -200
+     },
+     {
+      "titulo": "Automatizar",
+      "sub": "un monto fijo por mes",
+      "icono": "calendario",
+      "f": -200
+     },
+     {
+      "titulo": "Revisar",
+      "sub": "una vez al año",
+      "icono": "reloj",
+      "f": -200
+     }
+    ]
+   }
+  },
+  {
+   "ini": -300,
+   "fin": 100000,
+   "kicker": "Un ejemplo breve",
+   "titulo": [
+    "10,000 al 10%",
+    "durante 5 años"
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "periodos": 5,
+    "etiqueta_periodo": "Año",
+    "max": 16105,
+    "pasos": [
+     {
+      "tipo": "tasa",
+      "periodo": 1,
+      "texto": "10%",
+      "f": -200
+     },
+     {
+      "tipo": "base",
+      "periodo": 1,
+      "valor": 10000,
+      "f": -200
+     },
+     {
+      "tipo": "extra",
+      "periodo": 1,
+      "valor": 1000,
+      "f": -200
+     },
+     {
+      "tipo": "total",
+      "periodo": 1,
+      "valor": 11000,
+      "f": -200
+     },
+     {
+      "tipo": "base",
+      "periodo": 2,
+      "valor": 10000,
+      "f": -200,
+      "arrastre": 1000
+     },
+     {
+      "tipo": "extra",
+      "periodo": 2,
+      "valor": 1100,
+      "f": -200
+     },
+     {
+      "tipo": "total",
+      "periodo": 2,
+      "valor": 12100,
+      "f": -200
+     },
+     {
+      "tipo": "base",
+      "periodo": 3,
+      "valor": 10000,
+      "f": -200,
+      "arrastre": 2100
+     },
+     {
+      "tipo": "extra",
+      "periodo": 3,
+      "valor": 1210,
+      "f": -200
+     },
+     {
+      "tipo": "total",
+      "periodo": 3,
+      "valor": 13310,
+      "f": -200
+     },
+     {
+      "tipo": "base",
+      "periodo": 4,
+      "valor": 10000,
+      "f": -200,
+      "arrastre": 3310
+     },
+     {
+      "tipo": "extra",
+      "periodo": 4,
+      "valor": 1331,
+      "f": -200
+     },
+     {
+      "tipo": "total",
+      "periodo": 4,
+      "valor": 14641,
+      "f": -200
+     },
+     {
+      "tipo": "base",
+      "periodo": 5,
+      "valor": 10000,
+      "f": -200,
+      "arrastre": 4641
+     },
+     {
+      "tipo": "extra",
+      "periodo": 5,
+      "valor": 1464,
+      "f": -200
+     },
+     {
+      "tipo": "total",
+      "periodo": 5,
+      "valor": 16105,
+      "f": -200
+     },
+     {
+      "tipo": "foco",
+      "periodo": 5,
+      "f": -200
+     }
+    ],
+    "leyenda": {
+     "base": "capital",
+     "extra": "rendimiento",
+     "arrastre": "rendimiento previo"
+    }
+   }
+  },
+  {
+   "ini": -300,
+   "fin": 100000,
+   "kicker": "El dato",
+   "titulo": [
+    "Lo que suma",
+    "el tiempo"
+   ],
+   "grafico": {
+    "tipo": "numero",
+    "valor": 16105,
+    "prefijo": "$",
+    "f": -200,
+    "texto": "es lo que valen 10,000 después de 5 años al 10%"
+   }
+  },
+  {
+   "ini": -300,
+   "fin": 100000,
+   "kicker": "El punto de partida",
+   "titulo": [
+    "Tres datos",
+    "para el ejemplo"
+   ],
+   "grafico": {
+    "tipo": "fichas",
+    "items": [
+     {
+      "texto": "10,000",
+      "sub": "pesos",
+      "f": -200
+     },
+     {
+      "texto": "5",
+      "sub": "años",
+      "f": -200
+     },
+     {
+      "texto": "10%",
+      "sub": "de rendimiento anual",
+      "f": -200
+     }
+    ]
+   }
+  },
+  {
+   "ini": -300,
+   "fin": 100000,
+   "kicker": "Para que funcione",
+   "titulo": [
+    "Lo que",
+    "tenés que hacer"
+   ],
+   "grafico": {
+    "tipo": "lista",
+    "marca": "check",
+    "items": [
+     {
+      "texto": "Invertir a largo plazo",
+      "sub": "cinco años o más",
+      "f": -200
+     },
+     {
+      "texto": "Empezar lo antes posible",
+      "sub": "cada año cuenta",
+      "f": -200
+     },
+     {
+      "texto": "Reinvertir lo que ganás",
+      "sub": "no gastar los intereses",
+      "f": -200
+     },
+     {
+      "texto": "No sacar la plata antes",
+      "sub": "dejar que trabaje",
+      "f": -200
+     }
+    ]
+   },
+   "remate": {
+    "palabras": [
+     [
+      "el",
+      -200
+     ],
+     [
+      "tiempo",
+      -200
+     ],
+     [
+      "hace",
+      -200
+     ],
+     [
+      "el",
+      -200
+     ],
+     [
+      "trabajo",
+      -200
+     ]
+    ],
+    "acento_desde": 2
+   }
+  },
+  {
+   "ini": -300,
+   "fin": 100000,
+   "kicker": "Lineal o compuesto",
+   "titulo": [
+    "Dos formas",
+    "de crecer"
+   ],
+   "grafico": {
+    "tipo": "comparacion",
+    "a": {
+     "titulo": "Interés simple",
+     "sub": "solo sobre la capital",
+     "icono": "barras",
+     "f": -200,
+     "items": [
+      {
+       "texto": "Gana siempre lo mismo",
+       "f": -200
+      },
+      {
+       "texto": "Crece en línea recta",
+       "f": -200
+      }
+     ]
+    },
+    "b": {
+     "titulo": "Interés compuesto",
+     "sub": "capital + intereses",
+     "icono": "sube",
+     "f": -200,
+     "items": [
+      {
+       "texto": "Cada año gana más",
+       "f": -200
+      },
+      {
+       "texto": "Crece exponencialmente",
+       "f": -200
+      }
+     ]
+    },
+    "ganador": {
+     "lado": "b",
+     "f": -200,
+     "texto": "gana"
+    }
+   }
+  },
+  {
+   "ini": -300,
+   "fin": 100000,
+   "kicker": "Para recordar",
+   "grafico": {
+    "tipo": "cita",
+    "palabras": [
+     [
+      "El",
+      -200
+     ],
+     [
+      "interés",
+      -200
+     ],
+     [
+      "compuesto",
+      -200
+     ],
+     [
+      "es",
+      -200
+     ],
+     [
+      "la",
+      -200
+     ],
+     [
+      "fuerza",
+      -200
+     ],
+     [
+      "más",
+      -200
+     ],
+     [
+      "poderosa",
+      -200
+     ],
+     [
+      "del",
+      -200
+     ],
+     [
+      "universo",
+      -200
+     ]
+    ],
+    "acento_desde": 5,
+    "autor": "Frase atribuida a Albert Einstein",
+    "f_autor": -200
+   }
+  }
+ ]
+}

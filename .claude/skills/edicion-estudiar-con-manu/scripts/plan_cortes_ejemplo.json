@@ -1,0 +1,15 @@
+{
+ "_": "Plan de cortes de edicion-youtube/scripts/cortar.py (ritmo de YouTube, no de anuncio: edicion-youtube/estilos/pizarra/estilo.md sección 4). Tiempos en segundos del CRUDO o 'palabra~segundo'. preparar.sh pone la ruta del crudo.",
+ "crudo": "crudo/crudo.mp4",
+ "fps": "crudo",
+ "palabras": "palabras/crudo.json",
+ "tramo": [
+  0,
+  30
+ ],
+ "sacar": [],
+ "pausa_max": 0.5,
+ "respiro": 0.3,
+ "saltos_crudo": "auto",
+ "_fps": "fps 'crudo': cortar.py deja cortado.mp4 y cortes.json a la cadencia del crudo (24000/1001 queda 24000/1001). Nunca 30 fijo: 24->30 repite 1 cuadro de cada 5 y la cara va a tirones (Leandro 19/10/26)."
+}

@@ -1,0 +1,49 @@
+{"nota": 7.5,
+ "frase_de_leandro": "Quedó bastante bien, prolijo y natural; ya no tiene los errores de antes. Le falta un poco de vida a las fotos, que quedan quietas, y hay una franja rara en el espejo",
+ "banda": "7-8",
+ "techo_aplicado": "ninguno de lleno. C1 (faltan palabras gigantes e infografías, máx 3) no se aplica: es decisión de Leandro (v6b fue 9 sin ellas) y el aviso del perfil dice que ese techo falla con Loidi. Se usa como freno: no pasa de 8. C7 con 1-2 micro errores (máx 9).",
+ "reconocible_del_creador": "Loidi: escenario oscuro con pantallas LED, persona de cuerpo entero con aire; palabras gigantes detrás (O1, O2, O3) e infografías de línea de tiempo con íconos (O3, O4). Subtítulo blanco al pecho, títulos condensados en mayúscula con cursor. Cortes a fotos y videos realistas a pantalla completa cada pocos segundos, muchos con algo que se mueve (O1 caballo, O3 concesionaria, O4 manos en laptop).",
+ "recursos_firma": [
+  {"recurso": "Texto gigante detrás de la persona", "estado": "falta", "segundo": "todo; decisión de Leandro (v6b sin ellas fue 9), no se castiga"},
+  {"recurso": "Infografías con íconos", "estado": "falta", "segundo": "todo; mismo criterio"},
+  {"recurso": "Fotos realistas a pantalla completa ligadas a la frase", "estado": "mas plano", "segundo": "3-10, 17-19, 22-24, 28-30, 35-38, 41-42: ahora variadas y claras, pero todas quietas 2-4 s; Loidi mezcla videos con movimiento"},
+  {"recurso": "Subtítulo blanco al pecho + títulos condensados con cursor", "estado": "al nivel", "segundo": "0-1 NO ES HABLAR PERFECTO, 27 Y PUNTO., 49 VAN A VER UN GRAN CAMBIO."}
+ ],
+ "errores_repetidos": [
+  {"error": "Texto que se pisa", "esta": false, "segundo": "11, 21, 40, 42", "detalle": "ARREGLADO: un solo subtítulo por cuadro en todos los cambios"},
+  {"error": "Destello de otra cámara", "esta": false, "segundo": "40-41", "detalle": "ARREGLADO a lo que se ve en 1 cuadro por segundo: 40 Manu, 41 foto, sin otro plano. No hay tira cuadro a cuadro en 40,5 para confirmarlo del todo"},
+  {"error": "Se ve transparente", "esta": false, "segundo": "43,22-43,30", "detalle": "ARREGLADO: la foto sale y Manu entra limpio, sin doble exposición (hoja 3, fila 3)"},
+  {"error": "Plano quieto largo", "esta": true, "segundo": "8-10, 22-24, 28-30", "detalle": "la foto de 3-7 se partió bien (telón 3-5, espejo 6-7). Pero cada foto queda 3 s idéntica, sin ningún movimiento (8, 9 y 10 iguales; 22, 23 y 24 iguales; 28-30 igual). Movimiento 0,44 contra 0,55-0,74 de Loidi"},
+  {"error": "Micro error: franja gris sobre la foto", "esta": true, "segundo": "6-7", "detalle": "en la foto del espejo se ve una franja más oscura de borde recto a lo ancho, detrás del subtítulo (cruza también la espalda del chico de adelante). En las fotos oscuras no se nota; en esta, clara, sí. Probable oscurecedor del subtítulo con corte duro"},
+  {"error": "Imagen que no tiene que ver con la frase", "esta": false, "segundo": "8-10", "detalle": "ARREGLADO: orador lejos visto desde el público va con 'no, no, lejos'. Caja vacía con 'decir nada' (37-38) muy literal. El resto va con la frase"},
+  {"error": "Recurso o armado repetido", "esta": true, "segundo": "3-42", "detalle": "MEJORÓ: ahora hay espejo, oficina, caja de regalo, prensa, además de escenarios. Pero el armado sigue igual siempre: foto quieta a pantalla completa con subtítulo al medio; 4 de 8 fotos siguen siendo escenario o público oscuro (3-5, 8-10, 22-24, 28-30, 41-42)"},
+  {"error": "Fotos de mala calidad", "esta": true, "segundo": "41-42", "detalle": "la foto del aula desde atrás es muy oscura y borrosa, se ve barrosa al lado de las otras"},
+  {"error": "Se ve IA o falso", "esta": false, "segundo": "6-7, 17-19, 37-38", "detalle": "fotos generadas creíbles; persona real sin tocar. Sin tira de cara para parpadeo"},
+  {"error": "Piel o luz no natural", "esta": false, "segundo": "31, 45", "detalle": "aula clara, piel real (pedido de Manu)"},
+  {"error": "Texto chico o sobre la cara", "esta": false, "segundo": "", "detalle": "subtítulo al pecho, legible, mismo tamaño que Loidi en la hoja 4"},
+  {"error": "Copiado de un solo video", "esta": false, "segundo": "", "detalle": "toma de O1-O4"},
+  {"error": "Cosas de otro cliente o creador", "esta": false, "segundo": "", "detalle": ""},
+  {"error": "Cortes de voz / mezcla", "esta": false, "segundo": "", "detalle": "no escucho; LUFS -14,0, parejo con Loidi (-14,1 a -14,8)"}
+ ],
+ "criterios": [
+  {"criterio": "C1 Nivel de edición y parecido al original", "peso": 0.20, "nota": 6.5, "por_que": "subtítulo, títulos con cursor y fotos a pantalla completa son de Loidi; sin palabras gigantes ni infografías (decisión aceptada). Fotos solo quietas, una capa por cuadro", "segundo": "todo"},
+  {"criterio": "C2 Natural", "peso": 0.15, "nota": 8, "por_que": "persona real, fotos creíbles, ya no hay doble exposición", "segundo": "43"},
+  {"criterio": "C3 Fluido", "peso": 0.13, "nota": 7, "por_que": "entradas y salidas limpias, cambios entre ideas como pidió Manu; las fotos quietas 3 s le quitan vida", "segundo": "8-10, 22-24, 28-30"},
+  {"criterio": "C4 Imagen y frase", "peso": 0.11, "nota": 8.5, "por_que": "todas literales: telón 'cuesta hablar', espejo 'si veo', orador lejos 'lejos', escenario vacío 'nada', prensa 'políticos', caja vacía 'decir nada'", "segundo": "3-42"},
+  {"criterio": "C5 Variedad", "peso": 0.08, "nota": 6.5, "por_que": "más temas distintos, mismo armado en todas; escenario oscuro 4 veces", "segundo": "3-42"},
+  {"criterio": "C6 Cortes de voz", "peso": 0.08, "nota": 7, "por_que": "no se puede escuchar", "segundo": ""},
+  {"criterio": "C7 Prolijo", "peso": 0.07, "nota": 7.5, "por_que": "se fueron los subtítulos pisados, el destello y el fundido doble; queda la franja de 6-7", "segundo": "6-7"},
+  {"criterio": "C8 Look y luz", "peso": 0.05, "nota": 8, "por_que": "aula clara y natural como pidió Manu", "segundo": "31, 45"},
+  {"criterio": "C9 Material propio", "peso": 0.05, "nota": 7.5, "por_que": "nada ajeno; la foto de 41-42 está borrosa y oscura", "segundo": "41-42"},
+  {"criterio": "C10 Texto", "peso": 0.04, "nota": 8, "por_que": "lugar, tamaño y letra como Loidi, sin pisarse", "segundo": "todo"},
+  {"criterio": "C11 Mezcla", "peso": 0.04, "nota": 7, "por_que": "-14,0 LUFS; no puedo medir música bajo voz", "segundo": ""}
+ ],
+ "arreglos": [
+  {"orden": 1, "segundo": "8-10, 22-24, 28-30, 41-42", "que_hacer": "darle vida a las fotos sin zoom de golpe: un acercamiento lento y parejo (2-3 %) o un video corto real en 1-2 de ellas, como los clips de Loidi", "sube": 0.5},
+  {"orden": 2, "segundo": "6-7", "que_hacer": "sacar o suavizar el oscurecedor del subtítulo en la foto del espejo (degradé sin borde recto)", "sube": 0.3},
+  {"orden": 3, "segundo": "41-42", "que_hacer": "cambiar la foto oscura y borrosa del aula desde atrás por una nítida que muestre 'que la gente nos recuerde' (alguien que se acerca a saludar al orador)", "sube": 0.3},
+  {"orden": 4, "segundo": "22-24 o 28-30", "que_hacer": "reemplazar uno de los escenarios oscuros por otro tipo de imagen para cortar la repetición", "sube": 0.2},
+  {"orden": 5, "segundo": "40,5 y entradas de foto", "que_hacer": "confirmar con tira cuadro a cuadro que no queda ningún cuadro suelto y que el fundido de entrada dura 3-4 cuadros parejo en todas", "sube": 0.2}
+ ],
+ "confianza": "media",
+ "que_no_pude_ver": "no escucho audio (voz suave, música baja); no hay tira cuadro a cuadro de 40,5 ni de las entradas de foto (solo de salidas); la franja de 6-7 la veo en cuadros de 1 por segundo, puede ser parte de la foto aunque cruza a la persona de adelante."}

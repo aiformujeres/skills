@@ -1,0 +1,12 @@
+// Comunes v2: un solo import para los tramos.  import {PlanoAbierto, TituloGigante, ...} from "./comunes";
+// Heroe3D va aparte (trae three): import {Heroe3D} from "./comunes/Heroe3D";
+export * from "./base";
+export * from "./fuentes";
+export * from "./Look";
+export * from "./Plano";
+export * from "./Titulo";
+export * from "./Tarjeta3D";
+export * from "./Vidrio";
+export * from "./Desenfoque";
+export * from "./Sonido";
+export * from "./Subtitulos";

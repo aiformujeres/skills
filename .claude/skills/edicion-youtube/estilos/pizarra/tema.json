@@ -1,0 +1,62 @@
+{
+  "_": "Identidad y parametros del estilo pizarra. Unico lugar para colores, fuentes, textos fijos, tamaños y geometria. preparar.sh lo copia a proyecto/src/tema.json: cambiarlo ahi para cada video.",
+  "estilo": "pizarra",
+  "colores": {
+    "fondo": "#F5F2EC",
+    "tinta": "#23272E",
+    "tenue": "#7D838C",
+    "linea": "#DDD7CC",
+    "tarjeta": "#FFFFFF",
+    "acento": "#1E6B5C",
+    "acento_suave": "#9FC9BC",
+    "secundario": "#C9933A"
+  },
+  "fuentes": {
+    "titulo": {"familia": "Oswald", "archivo": "fuentes/Oswald.ttf", "pesos": "200 700", "peso": 600},
+    "texto": {"familia": "Inter", "archivo": "fuentes/Inter.ttf", "pesos": "100 900"}
+  },
+  "textos": {
+    "canal": "Nombre del canal",
+    "tema": "Tema del video",
+    "nombre": "Nombre del presentador"
+  },
+  "miles": ",",
+  "tamanos": {
+    "_": "px en 1920x1080. Minimos para que se lea en un celular: nada que haya que leer por debajo de 32.",
+    "titulo": 92, "titulo_min": 80,
+    "principal": 58, "principal_min": 48,
+    "secundario": 36, "secundario_min": 32,
+    "numero": 230, "numero_min": 120,
+    "dato": 112, "dato_min": 72,
+    "remate": 70, "remate_min": 54,
+    "cita": 112, "cita_min": 68,
+    "etiqueta": 28,
+    "decorativo": 22
+  },
+  "pizarra": {
+    "izq": 96,
+    "der": 1150,
+    "encabezado_y": 56,
+    "kicker_y": 128,
+    "titulo_y": 166,
+    "abajo": 1012,
+    "separacion": 46
+  },
+  "marco": {"x": 1220, "y": 150, "w": 620, "h": 780, "radio": 30},
+  "laterales": {"x": 86, "y": 270, "separacion": 22, "relleno": 26, "fila_escala": 0.86, "fila_alto": 128, "fila_hueco": 34},
+  "transicion_s": 0.73,
+  "pegar_a_salto_s": 0.35,
+  "punch_in": 1.07,
+  "deriva_zoom": 0.02,
+  "ojos_en_marco": 0.42,
+  "aire_arriba_marco": 0.12,
+  "aire_arriba_alterno": 0.085,
+  "aire_min_marco": 0.06,
+  "aire_max_marco": 0.15,
+  "marco_escala_max": 1.25,
+  "pelo_sobre_cara": 0.32,
+  "cara_max_en_marco": 0.5,
+  "seguimiento_suavizado_s": 0.6,
+  "fundido_final_s": 0.6,
+  "imagen": {"brillo": 1.05, "contraste": 1.03, "saturacion": 1.0}
+}

@@ -1,0 +1,15 @@
+{
+ "nota": "Valores de la base común (analizar-edicion/piezas/LISTA_COMUN.md). Cambiar uno solo si __CREADOR__ cae fuera del rango, y anotar en 'cambios' qué se midió y por qué.",
+ "creador": "__CREADOR__",
+ "armado": "__FECHA__",
+ "encuadre": {"cara_alto": 0.25, "cara_y": 0.30},
+ "cortes": {"union_mediana_s": 0.12, "union_max_s": 0.32, "respiro_fin_idea_s": 0.24, "uniones_parejas": true},
+ "voz": {"cadena": "highpass 80, compresor 3:1 a -24 dB, loudnorm -14 / -1,5 / LRA 7"},
+ "sonoridad": {"lufs": -14, "pico_dbtp": -1.0},
+ "musica": {"lu_bajo_voz": 15.5, "rango": [14, 18], "ducking_db": 4, "hook_con_musica": false},
+ "efectos": {"banco": "edicion-tiago/remotion/public/sfx", "max_por_sonido": 5, "mismo_cada_s": 10},
+ "subtitulo": {"letra": "Poppins 700", "px": 58, "max_palabras": 3, "pausa_corte_s": 0.35, "entra_cuadros": 2, "color_clave": "#C2A7E1"},
+ "zona": {"x": [65, 1015], "y": [270, 1248], "letra_min_px": 40},
+ "salida": {"cps": 30, "color": "bt709 tv", "audio": "AAC 256k", "celular": "720x1280, tope 2 Mbps"},
+ "cambios": []
+}

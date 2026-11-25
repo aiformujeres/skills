@@ -1,0 +1,22 @@
+// Miniaturas del crudo (base24/cuadros_base, 1 cada 2,5 s, recorte de la cara 120x160) para la pista VIDEO.
+import m00 from "./mini/m00.jpg";
+import m01 from "./mini/m01.jpg";
+import m02 from "./mini/m02.jpg";
+import m03 from "./mini/m03.jpg";
+import m04 from "./mini/m04.jpg";
+import m05 from "./mini/m05.jpg";
+import m06 from "./mini/m06.jpg";
+import m07 from "./mini/m07.jpg";
+import m08 from "./mini/m08.jpg";
+import m09 from "./mini/m09.jpg";
+import m10 from "./mini/m10.jpg";
+import m11 from "./mini/m11.jpg";
+import m12 from "./mini/m12.jpg";
+import m13 from "./mini/m13.jpg";
+import m14 from "./mini/m14.jpg";
+import m15 from "./mini/m15.jpg";
+import m16 from "./mini/m16.jpg";
+import m17 from "./mini/m17.jpg";
+import m18 from "./mini/m18.jpg";
+import m19 from "./mini/m19.jpg";
+export const MINIS: string[] = [m00, m01, m02, m03, m04, m05, m06, m07, m08, m09, m10, m11, m12, m13, m14, m15, m16, m17, m18, m19, ];

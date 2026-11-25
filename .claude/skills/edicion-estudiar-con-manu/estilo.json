@@ -1,0 +1,136 @@
+{
+ "nota": "Valores de la base común 16:9 (YouTube horizontal). Cambiar uno solo si Manu Casaubon (Estudiar con Manu) cae fuera del rango, y anotar en 'cambios' qué se midió y por qué.",
+ "creador": "Manu Casaubon (Estudiar con Manu)",
+ "armado": "2026-10-19",
+ "formato": "16x9",
+ "encuadre": {
+  "camara": "pantalla completa, sin recorte",
+  "zoom_por_tramo": [
+   1.03,
+   1.25
+  ],
+  "punch_tipico": 1.2,
+  "origen_zoom": "centro de la cara (caras.py)",
+  "punch_alternado": [
+   1.0,
+   1.2
+  ]
+ },
+ "cortes": {
+  "motor": "edicion-youtube/scripts/cortar.py",
+  "pausa_max_s": 0.5,
+  "respiro_s": 0.3,
+  "saltos_crudo": "auto",
+  "sacar": "errores, muletillas, repeticiones, arranques en falso; no frases enteras",
+  "control": "control_cortes.py sin ❌"
+ },
+ "voz": {
+  "cadena": "highpass 80, compresor 3:1 a -24 dB, loudnorm -14 / -1,5 / LRA 7 (comun.voz)"
+ },
+ "sonoridad": {
+  "lufs": -14,
+  "pico_dbtp": -1.0
+ },
+ "musica": {
+  "lu_bajo_voz": 15.5,
+  "rango": [
+   14,
+   18
+  ],
+  "ducking_db": 4,
+  "opcional": true
+ },
+ "efectos": {
+  "banco": "edicion-tiago/remotion/public/sfx",
+  "max_por_sonido": 5,
+  "mismo_cada_s": 10
+ },
+ "subtitulo": {
+  "letra": "Montserrat 900 (Black)",
+  "px": 70,
+  "max_palabras": 3,
+  "mayusculas": true,
+  "pausa_corte_s": 0.35,
+  "entra_cuadros": 0,
+  "color": "#FFFFFF",
+  "color_clave": "#F6D408",
+  "lugar": "centro en y 904 (84 % del alto), top 869",
+  "sombra": "0 3px 10px rgba(0,0,0,0.6)",
+  "se_esconde": "con título sobre stock, frase o apilado"
+ },
+ "zona": {
+  "x": [
+   96,
+   1824
+  ],
+  "y": [
+   54,
+   1026
+  ],
+  "letra_min_px": 32,
+  "esquina_inf_der_libre": {
+   "x_desde": 1440,
+   "y_desde": 756
+  }
+ },
+ "salida": {
+  "tam": "1920x1080",
+  "cps": "la del crudo (ffprobe r_frame_rate; 24000/1001 en la muestra)",
+  "color": "bt709 tv",
+  "audio": "AAC 256k",
+  "celular": "1280x720, tope 2 Mbps"
+ },
+ "cambios": [
+  "subtitulo: Montserrat Black 70 px MAYÚS, 3 palabras, y 904, sin animación (Vyaw 33 s, spec subtitulo) en vez de Poppins 54 px 5 palabras",
+  "punch-in: 1,0/1,2 alternado (spec corte.punch_in_set, salto_corte 1,14-1,30) en vez de 1,08",
+  "bordes de zoom: valen también en el borde de un b-roll o en una pausa entre palabras (plan.py), porque Manu hace jump cuts con cambio de tamaño",
+  "recursos: broll (con titulo o frase), palabra, apilado en Estilo.tsx; la tarjeta de ejemplo de la base se sacó",
+  "música: se deja 15,5 LU bajo la voz (base); Vyaw mide 8,6 pero el rango de 6 videos llega a 18,9",
+  "cps: la del crudo, nunca 30 fijo (Leandro 19/10/26: el crudo 23,976 llevado a 30 repetía 1 cuadro de cada 5 y Manu se veía a tirones). plan.json 'fps': 'crudo'",
+  "textos sobre el set (palabra, apilado): debajo del mentón con top calculado por plan.py; nunca sobre boca o nariz (juez 19/10/26, nota 7: tapaban la cara)",
+  "palabra roja sobre el set: no (no se lee sobre el set oscuro); rojo solo en título de stock",
+  "ritmo: 14,5 a 16 cambios/min (antes 14 a 17; la muestra con 17,7 se vio apurada)",
+  "look: contraste 1,05, saturación 1,05, sepia 0,06 solo en la cámara (spec color.ajuste_crudo)",
+  "titulo/frase de stock con `hasta`: el clip sigue sin texto y con subtítulo, un cambio de plano menos",
+  "hook (Leandro 19/10/26: 'se queda demasiado la pregunta, más dinámico'): cada texto <= 1,5 s desde su primera palabra, sale apenas termina la voz (plan.py pone hasta), pregunta larga partida en pedazos sobre planos distintos de ~1-1,5 s, ningún plano del hook > 2 s; palabra gigante palabra por palabra con pop de 3 cuadros"
+ ],
+ "ritmo": {
+  "cambios_por_min": [
+   14.5,
+   16
+  ],
+  "sin_cara_pct": [
+   45,
+   55
+  ],
+  "efectos_por_min": [
+   11,
+   14
+  ]
+ },
+ "paleta": {
+  "amarillo": "#F6D408",
+  "amarillo_set": "#FFCC00",
+  "celeste": "#A0FFF6",
+  "celeste_2023": "#41DCDD",
+  "rojo": "#9F0000",
+  "lima": "#D9F655"
+ },
+ "look": {
+  "camara": "contrast(1.05) saturate(1.05) sepia(0.06)",
+  "stock": "sin cambio",
+  "fuente": "spec color.ajuste_crudo"
+ },
+ "hook": {
+  "tope_pregunta_s": 1.5,
+  "tope_plano_s": 2.0,
+  "cambio_bajo_pregunta_s": [
+   1.0,
+   1.5
+  ],
+  "entrada": "palabra por palabra con la voz (chica_t y grande_t como lista); la gigante con pop 1,12 -> 1,0 en 3 cuadros",
+  "salida": "seca, al terminar la voz de la última palabra (+0,08 s)",
+  "muestra_v3": "17 cambios en 22,8 s (45/min), plano más largo 1,85 s, textos 0,8 a 1,46 s",
+  "fuente": "Leandro 19/10/26 sobre la muestra v2 (preguntas de 2,4 a 4,2 s sobre un plano)"
+ }
+}

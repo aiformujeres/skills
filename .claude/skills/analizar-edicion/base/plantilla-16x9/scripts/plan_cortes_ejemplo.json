@@ -1,0 +1,10 @@
+{
+ "_": "Plan de cortes de edicion-youtube/scripts/cortar.py (ritmo de YouTube, no de anuncio: edicion-youtube/estilos/pizarra/estilo.md sección 4). Tiempos en segundos del CRUDO o 'palabra~segundo'. preparar.sh pone la ruta del crudo.",
+ "crudo": "crudo/crudo.mp4",
+ "palabras": "palabras/crudo.json",
+ "tramo": [0, 30],
+ "sacar": [],
+ "pausa_max": 0.5,
+ "respiro": 0.3,
+ "saltos_crudo": "auto"
+}

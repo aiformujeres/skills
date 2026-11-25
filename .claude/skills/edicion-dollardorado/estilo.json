@@ -1,0 +1,145 @@
+{
+ "nota": "Valores de la base común salvo los marcados en 'cambios' (medidos en los 6 reels H2 de Toni, 25/10/26).",
+ "creador": "Dollar Dorado",
+ "armado": "2026-10-25",
+ "encuadre": {
+  "cara_alto": 0.2,
+  "cara_y": 0.52,
+  "nota": "techo del crudo de Persona (25-28 % del alto); Toni 10-12 % con cara en y 60 %"
+ },
+ "cortes": {
+  "union_mediana_s": 0.12,
+  "union_max_s": 0.32,
+  "respiro_fin_idea_s": 0.24,
+  "uniones_parejas": true
+ },
+ "voz": {
+  "cadena": "highpass 80, compresor 3:1 a -24 dB, loudnorm -14 / -1,5 / LRA 7"
+ },
+ "sonoridad": {
+  "lufs": -14,
+  "pico_dbtp": -1.0
+ },
+ "musica": {
+  "lu_bajo_voz": 14.5,
+  "rango": [
+   14,
+   18
+  ],
+  "ducking_db": 4,
+  "hook_con_musica": true,
+  "nota": "Toni 13 LU desde 0 s; musica.py exige 14-18. Muda en el remate del hook (6,2-7,08 s). Script: scripts/musica_bus.py"
+ },
+ "efectos": {
+  "banco": "edicion-tiago/remotion/public/sfx",
+  "por_video": "2-4 (whoosh en el 1er punch-in, riser+impacto en el remate serif, whoosh rápido al entrar la tarjeta)",
+  "max_por_sonido": 5,
+  "mismo_cada_s": 10
+ },
+ "subtitulo": {
+  "letra": "Poppins 700",
+  "px": 58,
+  "max_palabras": 3,
+  "pausa_corte_s": 0.35,
+  "entra_cuadros": 2,
+  "color_clave": "#C2A7E1",
+  "nota": "no se usa: el texto chico palabra por palabra hace de subtítulo"
+ },
+ "zona": {
+  "x": [
+   65,
+   1015
+  ],
+  "y": [
+   270,
+   1248
+  ],
+  "letra_min_px": 40
+ },
+ "salida": {
+  "cps": 30,
+  "color": "bt709 tv; grading en Remotion sobre el crudo (no hay cubo)",
+  "audio": "AAC 256k",
+  "celular": "720x1280, tope 2 Mbps"
+ },
+ "cambios": [
+  "25/10/26 encuadre: cara 0,20 / y 0,52 (techo del crudo del 06)",
+  "25/10/26 música: 14,5 LU y con música en el hook (Toni arranca con cama a 13 LU)",
+  "25/10/26 subtítulo: reemplazado por el chico de 48 px palabra por palabra",
+  "25/10/26 cortes: punch-ins secos en vez de cortes de plano (Toni 27,9 cortes/min con b-roll rodado; el crudo no lo tiene)"
+ ],
+ "formato": {
+  "nombre": "H2: 16:9 dentro del vertical, texto a un costado de la cara",
+  "franja": {
+   "y": 565,
+   "alto": 790,
+   "ventana_x": 200,
+   "ventana_ancho": 788,
+   "escala_crudo": 0.73,
+   "ancla": [
+    371,
+    260
+   ],
+   "desplaza_y": 90,
+   "fondo": "#07090c"
+  },
+  "fondo_desenfocado": "crudo recortado 1080x790 alrededor de la cara, gblur 28, brightness -0,12, saturación 0,85; en Remotion brightness(2.3) saturate(1.5)",
+  "grading_crudo": "contrast(1.12) saturate(1.32) brightness(1.06)",
+  "negro_arriba_abajo": true
+ },
+ "camara": {
+  "punch_in_niveles": [
+   1.0,
+   1.12,
+   1.0,
+   1.22,
+   1.06,
+   1.17
+  ],
+  "corte_seco_en": "remate serif y cifras siempre; palabra grande si pasaron 1,45 s; bloque chico si pasaron 2,0 s",
+  "max_sin_cambio_s": 3.2,
+  "empuje_pct_s": 0.8
+ },
+ "texto": {
+  "chico": {
+   "letra": "Montserrat Medium",
+   "px": 48,
+   "nota": "Toni ~37 px en 1920; regla de Leandro 40 px mínimo"
+  },
+  "grande": {
+   "letra": "Montserrat Bold",
+   "ratio": 2.3,
+   "fade_cuadros": 6,
+   "retraso_cuadros": 2,
+   "salida": "seca"
+  },
+  "serif": {
+   "letra": "Instrument Serif Italic",
+   "px": 84,
+   "posicion": "centro bajo el mentón",
+   "cuantos": "2-3 por video, remates con punto"
+  },
+  "lado": "opuesto a la cara, nunca encima",
+  "bloques_min": 43,
+  "solo_palabras_dichas": true,
+  "columna": {
+   "centro": [
+    60,
+    1020
+   ],
+   "top_centro": 1120,
+   "alto_centro": 150
+  }
+ },
+ "broll": {
+  "insertos": "pantallas rehechas en Remotion (doc que se escribe, línea de tiempo, panel de anuncios), fondo #121318, ventana 740x690 a x 430 scale 0,82",
+  "pct_toni": 33,
+  "pct_prueba": 6.6
+ },
+ "placa": {
+  "color": "#EFEDF1",
+  "texto": "Haz clic acá abajo",
+  "entra": "corte seco al terminar la voz",
+  "sin_negro_final": true
+ }
+}

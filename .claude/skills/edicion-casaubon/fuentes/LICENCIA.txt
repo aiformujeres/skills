@@ -1,0 +1,5 @@
+Sequel Sans (OGJ Type Design, Oliver Jeschke) es una letra PAGA.
+Estos archivos vienen del Drive que pasó el editor de Manuel Casaubon y son una copia de dafontfile.org
+("Download best premium fonts for free"): sirven para pruebas internas, no para pautar.
+Antes de publicar anuncios de un cliente con esta letra, comprar la licencia de escritorio/video en OGJ Type Design
+(o reemplazarla por una gratis parecida y volver a medir con control.py).

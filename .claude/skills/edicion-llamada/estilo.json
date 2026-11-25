@@ -1,0 +1,135 @@
+{
+ "nota": "Valores de la base común (LISTA_COMUN). Lo que cambia para Llamada partida (Naza Gamero, análisis 20261010_DeVJG3uPDch) está en 'cambios' con lo medido y el porqué.",
+ "creador": "Llamada partida (Naza Gamero)",
+ "armado": "2026-10-19",
+ "encuadre": {
+  "cara_alto": null,
+  "cara_y": null,
+  "ventanas": "dos ventanas apiladas 950x630 (x 65, y 150-780 y 800-1430), radio 14, recorte fijo por persona con 'tam' en VENTANAS (ventanas.py); caras dentro de y 270-1248; en el hook solo la de arriba y el título en y 1024"
+ },
+ "cortes": {
+  "union_mediana_s": 0.12,
+  "union_max_s": 0.32,
+  "respiro_fin_idea_s": 0.24,
+  "uniones_parejas": true
+ },
+ "voz": {
+  "cadena": "highpass 80, compresor 3:1 a -24 dB, loudnorm -14 / -1,5 / LRA 7"
+ },
+ "sonoridad": {
+  "lufs": -14,
+  "pico_dbtp": -1.0
+ },
+ "musica": {
+  "lu_bajo_voz": 15.5,
+  "rango": [
+   14,
+   18
+  ],
+  "ducking_db": 4,
+  "hook_con_musica": false
+ },
+ "efectos": {
+  "banco": "ninguno",
+  "max_por_sonido": 0,
+  "mismo_cada_s": 0
+ },
+ "subtitulo": {
+  "letra": "Arial 400 (Helvetica/Arial de Naza)",
+  "px": 46,
+  "mayuscula": true,
+  "color": "#FEFCFF",
+  "sombra": false,
+  "max_palabras": 3,
+  "pausa_corte_s": 0.35,
+  "entra_cuadros": 0,
+  "centro_y": 705,
+  "apagado_en_pantallas": true,
+  "caja": "rgba(20,18,21,0.84) radio 14, sobre la parte baja de la ventana de arriba"
+ },
+ "zona": {
+  "x": [
+   65,
+   1015
+  ],
+  "y": [
+   270,
+   1248
+  ],
+  "letra_min_px": 40
+ },
+ "salida": {
+  "cps": 48,
+  "color": "bt709 tv",
+  "audio": "AAC 256k",
+  "celular": "720x1280, tope 2 Mbps"
+ },
+ "cambios": [
+  {
+   "que": "cps 30 -> 48",
+   "medido": "crudo de 23,976 reales; Naza a 60",
+   "porque": "LISTA_COMUN a10: 48 sobre base de 24 (cada cuadro dos veces), sin tirón"
+  },
+  {
+   "que": "subtítulo Poppins 700 58 px con pop -> Arial 400 44 px mayúscula, sin sombra, cambio seco, centro y 810, apagado en pantallas",
+   "medido": "84 bloques: Helvetica/Arial regular, mayúscula, blanco #FEFCFF, mediana 2 palabras, 0,6 s por bloque; falta en las 4 pantallas (visible 73,7 %)",
+   "porque": "es la marca del formato: subtítulo de app, plano, entre las ventanas"
+  },
+  {
+   "que": "cámara a pantalla completa -> dos ventanas apiladas 950x370 (propuesta vertical del análisis)",
+   "medido": "horizontal 1916x1080: ventanas 846x470 y 835x470; en el feed quedan en una banda de 608 px (cara 137 px)",
+   "porque": "en vertical la cara queda al doble; lado a lado se descartó (caras de 230 px y fondo vacío)"
+  },
+  {
+   "que": "efectos de sonido -> ninguno",
+   "medido": "los golpes de linea.txt no son transitorios en el espectro; las pantallas entran en silencio",
+   "porque": "Naza no usa"
+  },
+  {
+   "que": "fondo",
+   "medido": "#141215 plano en la llamada, #010002 en el hook; pantallas #0B090C con viñeta, luz y brillo naranja, grano",
+   "porque": "identidad del formato"
+  },
+  {
+   "que": "entradas con rebote 1,05-1,15 -> blur + escala sin pasarse de 1",
+   "medido": "Naza: burbujas 0,4 -> 1,05 -> 1 en 4 cuadros; ítems de lista se pasan a ~1,15",
+   "porque": "control.md §10 y pedido de Leandro (rebote descartado)"
+  },
+  {
+   "que": "música 16,1 -> 15,5 LU bajo la voz",
+   "medido": "Naza: cama suave 84,5 bpm a 16,1 LU",
+   "porque": "aviso del coordinador: 15,5 dentro de 14-18"
+  },
+  {
+   "que": "cara (cara_alto/cara_y) sin uso",
+   "medido": "Naza: cara 244 px en ventana de 470 (52 %)",
+   "porque": "la cara se encuadra en cada ventana con el recorte fijo de ventanas.py (cabeza ~75 % del alto en la prueba: la caja de 274 px de la propuesta cortaba pelo y mentón)"
+  },
+  {
+   "que": "ventanas 950x370 -> 950x630; placas de tarjetas -> figuras con halo; cierre en la placa final",
+   "medido": "juez 1 de la prueba AREI: 6,5 (40 % de abajo negro, placas sin figuras, poco movimiento, segundo vacío con tipeo, cierre en frase cortada)",
+   "porque": "arreglos 1-5 del juez; vuelta 2 de la prueba"
+  }
+ ],
+ "fondo": {
+  "llamada": "#141215",
+  "hook": "#010002",
+  "pantallas": "#0B090C con viñeta #030104, luz #1F1D20 arriba a la izquierda, brillo #1E120D abajo a la derecha, grano 5 %"
+ },
+ "pantallas": {
+  "tarjeta": "#19171A borde #2C2A2D radio 18",
+  "naranja": "#EB651E",
+  "titulo": "#B65425 Inter 600 40 px con barra naranja, entra con el primer elemento (sin tipeo ni segundo vacío)",
+  "entrada": "blur 10 a 0 + subida 28 px + escala 0,94 a 1 en 0,42 s (bezier .16,1,.3,1, sin pasarse), arranca 0,12 s antes",
+  "antes_de_la_voz_s": 0.2,
+  "largo_s": [
+   5.4,
+   7.2
+  ],
+  "entra_sale": "corte seco",
+  "tipos": "lista (letras + persona que argumenta con globo), cadena (nodos con halo en zigzag + flechas que se dibujan), evidencia (documento que se dibuja + 2 tarjetas causa -> efecto), cierre (letras grandes + uno que habla a tres; dura hasta el final)",
+  "movimiento": "deriva -10 px + zoom 3,5 % por placa, halos y brillo que respiran (2,4 s), punto de luz que recorre las flechas, luz del fondo que se mueve",
+  "halo": "círculo #151316, anillo #3A383B -> #EB651E al prenderse, halo radial naranja que respira",
+  "fondo_abajo": "letra fantasma de 760 px al 3 % y brillo naranja en y ~1500 (decoración fuera de zona)"
+ }
+}

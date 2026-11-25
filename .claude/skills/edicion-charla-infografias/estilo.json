@@ -1,0 +1,167 @@
+{
+ "nota": "Valores de la base común (analizar-edicion/piezas/LISTA_COMUN.md). Cambiar uno solo si Charla con infografías (Nico Fernández Miranda) cae fuera del rango, y anotar en 'cambios' qué se midió y por qué.",
+ "creador": "Charla con infografías (Nico Fernández Miranda)",
+ "armado": "2026-10-19",
+ "encuadre": {
+  "cara_alto": 0.25,
+  "cara_y": 0.3
+ },
+ "cortes": {
+  "union_mediana_s": 0.12,
+  "union_max_s": 0.32,
+  "respiro_fin_idea_s": 0.24,
+  "uniones_parejas": true
+ },
+ "voz": {
+  "cadena": "highpass 80, compresor 3:1 a -24 dB, loudnorm -14 / -1,5 / LRA 7"
+ },
+ "sonoridad": {
+  "lufs": -14,
+  "pico_dbtp": -1.0
+ },
+ "musica": {
+  "lu_bajo_voz": 15.5,
+  "rango": [
+   14,
+   18
+  ],
+  "ducking_db": 4,
+  "hook_con_musica": false
+ },
+ "efectos": {
+  "banco": "edicion-tiago/remotion/public/sfx",
+  "max_por_sonido": 5,
+  "mismo_cada_s": 10
+ },
+ "subtitulo": {
+  "letra": "Montserrat 700",
+  "px": 54,
+  "max_palabras": 3,
+  "pausa_corte_s": 0.35,
+  "entra_cuadros": 2,
+  "color_clave": "#EA5C0E",
+  "y": 1160,
+  "palabras_que_vienen": 0.6,
+  "sombra": "0 0 3px rgba(0,0,0,.85), 0 2px 5px rgba(0,0,0,.8), 0 4px 22px rgba(0,0,0,.7)"
+ },
+ "zona": {
+  "x": [
+   65,
+   1015
+  ],
+  "y": [
+   270,
+   1248
+  ],
+  "letra_min_px": 40
+ },
+ "salida": {
+  "cps": 30,
+  "color": "bt709 tv",
+  "audio": "AAC 256k",
+  "celular": "720x1280, tope 2 Mbps"
+ },
+ "cambios": [
+  {
+   "que": "cámara",
+   "base": "un encuadre fijo, cara 0,25 del alto",
+   "se_usa": "dos recortes del mismo cuadro: WS x1,78 (cara 5,7 %) y CU x2,7 (cara 8,6 %), alternados en cada corte y en tramos > 4,2 s",
+   "por_que": "la ref tiene 2 cámaras reales (CU 24-28 %); el crudo 1080p tiene techo x3,0 sin que la cara quede blanda",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "subtítulo",
+   "base": "Poppins 700 58 px, debajo del mentón",
+   "se_usa": "Montserrat 700 54 px FIJO en y 1160, clave naranja #EA5C0E",
+   "por_que": "la letra del creador (Montserrat); la ref lo pone en y 1320, fuera de la zona segura: se sube adentro",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "música",
+   "base": "15,5 LU bajo la voz",
+   "se_usa": "15,5 LU (medido 14,6)",
+   "por_que": "la ref está a 19,4 LU, casi no se oye; manda la base",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "pausas",
+   "base": "recorte de pausas (unión 0,12 s)",
+   "se_usa": "las de la base (mediana 0,15 s)",
+   "por_que": "la ref no recorta (15,3 s de silencio); regla de la base",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "letra de pantallas",
+   "base": "Poppins",
+   "se_usa": "Montserrat 900 + Instrument Serif Italic",
+   "por_que": "la ref usa Montserrat Black y una serif tipo Cormorant; Instrument Serif es la libre más parecida",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "tamaño de infografías",
+   "base": "-",
+   "se_usa": "títulos 76-92 px, tarjetas grandes",
+   "por_que": "la ref usa 44-46 px en tarjetas chicas y densas; más grande se lee mejor en el celular (diferencia a revisar con Leandro)",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "zona y botones",
+   "base": "x 65-1015, y 270-1248",
+   "se_usa": "además, nada de texto ni tarjeta en x > 888 debajo de y 845: énfasis ≤ 740 px centrado en x 500, papel 730 px, casilleros 760, inserto 16:9 en y 300",
+   "por_que": "la columna de botones de Reels",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "efectos",
+   "base": "-",
+   "se_usa": "impacto_grave, whoosh_aire, whoosh_barrido rotando en el corte a infografía o inserto, ≥ 3 s entre sí, máx 6",
+   "por_que": "la ref pone impacto grave suave en cada corte a mundo; con 2 sonidos se repetía uno a < 10 s",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "color de cámara",
+   "base": "sin color propio",
+   "se_usa": "grado ffmpeg en camara.py (estilo.json camara.color): menos verde, blancos -7 %, sombras más hondas, cara igual; sin viñeta",
+   "por_que": "juez 7,5: aula fría, verdosa y plana; Leandro descartó la viñeta",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "énfasis",
+   "base": "-",
+   "se_usa": "4 por video (2,8/min): DIETA, IMPOSIBLE, OBJETIVO, SIMPLE; blancas, naranja solo en negaciones",
+   "por_que": "juez: con 11 (7,8/min) se gastaba el recurso; la ref lo usa ocasional y en blanco",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "subtítulo",
+   "base": "palabras que vienen al 30 %",
+   "se_usa": "al 60 % con borde oscuro corto + halo",
+   "por_que": "juez: en gris claro no se leían sobre pared y remera blancas",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "entrada de paneles",
+   "base": "-",
+   "se_usa": "título y primer elemento entran con el corte a azul (casilleros con rayas hasta que lo dice)",
+   "por_que": "juez: panel vacío casi 1 s y título solo ~2 s",
+   "fecha": "2026-10-19"
+  },
+  {
+   "que": "papel y jerarquía",
+   "base": "-",
+   "se_usa": "papel en perspectiva (rotateX 11->6, rotateY -24->-13, perspectiva 1250) con cabecera tipo revista; jerarquía = tarjetas que suben a escalones y se unen con flechas",
+   "por_que": "juez: infografías planas y puntos abstractos; la ref tiene paper 3D",
+   "fecha": "2026-10-19"
+  }
+ ],
+ "camara": {
+  "color": "colorchannelmixer=rr=1.01:gg=0.925:bb=0.875,colorbalance=gh=-0.02,curves=all='0/0 0.10/0.05 0.25/0.20 0.42/0.455 0.62/0.675 0.85/0.85 1/0.89'",
+  "vineta": false,
+  "medido": "pared a* -6,5 -> -1, b* +3 -> +7; Y p98 232 -> 215, p2 19 -> 8; cara L 45,7 -> ~45 (sin oscurecer)"
+ },
+ "enfasis": {
+  "cuantos": "3 o 4 por video (las palabras más fuertes)",
+  "color": "blanco; naranja #EA5C0E solo en negaciones (IMPOSIBLE, NO)",
+  "el_resto": "subtítulo normal"
+ }
+}

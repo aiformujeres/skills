@@ -1,0 +1,38 @@
+[
+ {
+  "familia": "Anton",
+  "peso": 400,
+  "italica": false,
+  "archivo": "Anton-Regular.ttf"
+ },
+ {
+  "familia": "Caveat",
+  "peso": 700,
+  "italica": false,
+  "archivo": "Caveat-Bold.ttf"
+ },
+ {
+  "familia": "Instrument Serif",
+  "peso": 400,
+  "italica": true,
+  "archivo": "InstrumentSerif-Italic.ttf"
+ },
+ {
+  "familia": "Instrument Serif",
+  "peso": 400,
+  "italica": false,
+  "archivo": "InstrumentSerif-Regular.ttf"
+ },
+ {
+  "familia": "Poppins",
+  "peso": 700,
+  "italica": false,
+  "archivo": "Poppins-Bold.ttf"
+ },
+ {
+  "familia": "Poppins",
+  "peso": 600,
+  "italica": false,
+  "archivo": "Poppins-SemiBold.ttf"
+ }
+]

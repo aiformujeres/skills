@@ -1,0 +1,23 @@
+{
+ "nota": "Manu Casaubon editado al estilo de Jonatan Loidi, receta de la v3 (2026-10-19, juez 7,5) con el look de la v6b (Leandro le puso 9). Los valores que usan los scripts están en ellos; este archivo es el resumen y el porqué.",
+ "creador": "Jonatan Loidi",
+ "armado": "2026-10-19",
+ "camaras": {"fuentes": "2 celulares sincronizados por audio con la charla", "escala": [1.0, 1.5], "por_toma": "fija (mediana del alto de cara)", "cara_alto": 0.10, "tope_cara_px": 300, "union_misma_camara": "fundido 4 cuadros", "cambio_de_camara": "debajo de una imagen ya entera", "charla": "nunca (solo respaldo)"},
+ "cortes": {"motor": "edicion-heras --solo-audio", "cortes_py": "0 ❌", "union_mediana_s": 0.08},
+ "voz": {"cadena": "highpass 80, eq -3 dB en 220, +2 dB en 2800, compresor 2:1 a -24 dB (limpiar_voz.py)"},
+ "sonoridad": {"lufs": -14, "limitador": 0.93},
+ "musica": {"lu_bajo_voz": 15, "hook_db": -5, "piso_lu": 12, "fade_final_s": 1.2},
+ "efectos": {"banco": "edicion-heras/sfx", "clic_lu": 15, "whoosh_lu": 18, "tecleo_lu": 19, "whoosh": ["whoosh_aire", "whoosh_barrido"], "impacto": "impacto_grave en la palabra grande"},
+ "imagenes": {"origen": "Codex imagegen (gen_imagen.sh)", "tiempo_pct": [40, 45], "max_s": 3.2, "entra_cuadros": 8, "sale_cuadros": 4, "empuje_por_s": 0.045, "filtro": "brightness 0.9 saturate 0.85 contrast 0.92"},
+ "subtitulo": {"letra": "Montserrat 700", "px": 63, "y": 880, "color": "#FBFBFD", "max_palabras": 3, "max_letras": 18, "min_cuadros": 15, "adelanto_cuadros": 2, "pisarse": false},
+ "textos": {"tipeo": "Oswald 108 px con cursor, sobre el gancho", "grande": "150 px, la palabra remate", "enfasis": "76/106 px, palabra por palabra al cierre"},
+ "grado": "eq contrast 1.08 saturation 1.15 gamma 0.95 (color natural del aula)",
+ "salida": {"cps": 60, "tamano": "1080x1920", "audio": "AAC 256k", "liviano": "720 de ancho, crf 27"},
+ "cambios": [
+  "Música 15 LU bajo la voz (no 15,5 de la base): mediana de Loidi 16,3; con 10,5 de objetivo de musica.py + piso de 12 LU queda en ~15,4.",
+  "Sin zoom de golpe ni barridos (Loidi tiene zoom_plano 5 y movimiento 2,5): Leandro pidió cortes más sutiles.",
+  "Imágenes 40-45 % del tiempo (Loidi ~24 %): pedido de Leandro sobre v1/v2.",
+  "Color natural de la v6b, no el de Loidi (más oscuro y saturado): pedido de Manu.",
+  "Salida 60 cps (la base es 30): el tipeo de Loidi va a 1 letra cada 2 cuadros a 60."
+ ]
+}

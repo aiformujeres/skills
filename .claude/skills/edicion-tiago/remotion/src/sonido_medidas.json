@@ -1,0 +1,150 @@
+{
+ "nota": "medir_sfx.py (cuenta de chequeo.py)",
+ "sfx": {
+  "brillo": {
+   "pico_s": 1.7814,
+   "nivel_db": -12.97,
+   "pico_db": -12.97,
+   "dura_s": 6.0
+  },
+  "brillo_whoosh": {
+   "pico_s": 0.4534,
+   "nivel_db": -10.55,
+   "pico_db": -3.62,
+   "dura_s": 3.5
+  },
+  "clic_burbuja": {
+   "pico_s": 0.1131,
+   "nivel_db": -27.02,
+   "pico_db": 2.79,
+   "dura_s": 0.204
+  },
+  "clic_check": {
+   "pico_s": 0.105,
+   "nivel_db": -15.4,
+   "pico_db": -6.99,
+   "dura_s": 0.237
+  },
+  "clic_select": {
+   "pico_s": 0.0679,
+   "nivel_db": -9.92,
+   "pico_db": -0.96,
+   "dura_s": 1.105
+  },
+  "ding_atencion": {
+   "pico_s": 0.0067,
+   "nivel_db": -11.47,
+   "pico_db": 1.7,
+   "dura_s": 1.52
+  },
+  "ding_logro": {
+   "pico_s": 0.1189,
+   "nivel_db": -10.93,
+   "pico_db": 2.02,
+   "dura_s": 2.4
+  },
+  "ding_servicio": {
+   "pico_s": 0.0186,
+   "nivel_db": -12.61,
+   "pico_db": 2.75,
+   "dura_s": 1.179
+  },
+  "impacto_grave": {
+   "pico_s": 0.0802,
+   "nivel_db": -9.43,
+   "pico_db": 1.45,
+   "dura_s": 3.469
+  },
+  "impacto_intro": {
+   "pico_s": 1.3084,
+   "nivel_db": -7.49,
+   "pico_db": 1.92,
+   "dura_s": 5.994
+  },
+  "impacto_whoosh": {
+   "pico_s": 0.6324,
+   "nivel_db": -6.22,
+   "pico_db": 2.14,
+   "dura_s": 4.063
+  },
+  "impacto_zoom": {
+   "pico_s": 0.5169,
+   "nivel_db": -9.91,
+   "pico_db": 2.04,
+   "dura_s": 1.222
+  },
+  "nota_do": {
+   "pico_s": 0.0305,
+   "nivel_db": -5.45,
+   "pico_db": -18.73,
+   "dura_s": 0.9
+  },
+  "nota_do5": {
+   "pico_s": 0.0274,
+   "nivel_db": -6.08,
+   "pico_db": -18.13,
+   "dura_s": 0.9
+  },
+  "nota_mi": {
+   "pico_s": 0.0312,
+   "nivel_db": -5.4,
+   "pico_db": -18.81,
+   "dura_s": 0.9
+  },
+  "nota_sol": {
+   "pico_s": 0.0319,
+   "nivel_db": -5.43,
+   "pico_db": -18.81,
+   "dura_s": 0.9
+  },
+  "pop_burbuja": {
+   "pico_s": 0.2417,
+   "nivel_db": -11.86,
+   "pico_db": -2.13,
+   "dura_s": 0.381
+  },
+  "pop_duro": {
+   "pico_s": 0.0466,
+   "nivel_db": -15.36,
+   "pico_db": 2.69,
+   "dura_s": 1.175
+  },
+  "riser_reverso": {
+   "pico_s": 0.4316,
+   "nivel_db": -8.18,
+   "pico_db": 0.95,
+   "dura_s": 10.077
+  },
+  "tecleo_celular": {
+   "pico_s": 2.8809,
+   "nivel_db": -21.51,
+   "pico_db": 1.08,
+   "dura_s": 4.504
+  },
+  "whoosh_aire": {
+   "pico_s": 0.7194,
+   "nivel_db": -10.36,
+   "pico_db": 1.46,
+   "dura_s": 2.321
+  },
+  "whoosh_barrido": {
+   "pico_s": 0.3365,
+   "nivel_db": -9.24,
+   "pico_db": -0.87,
+   "dura_s": 0.781
+  },
+  "whoosh_rapido": {
+   "pico_s": 0.725,
+   "nivel_db": -11.23,
+   "pico_db": -3.05,
+   "dura_s": 1.757
+  },
+  "sub_final": {
+   "pico_s": 0.005,
+   "nivel_db": -12.6,
+   "pico_db": -1.38,
+   "dura_s": 0.5
+  }
+ },
+ "voz_db": -15.29
+}

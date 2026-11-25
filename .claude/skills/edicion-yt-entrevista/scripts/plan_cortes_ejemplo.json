@@ -1,0 +1,15 @@
+{
+ "_": "Plan de cortes de edicion-youtube/scripts/cortar.py (ritmo de YouTube, no de anuncio: edicion-youtube/estilos/pizarra/estilo.md sección 4). Tiempos en segundos del CRUDO o 'palabra~segundo'. preparar.py pone la ruta del maestro (crudo/maestro.mov: las 2 cámaras lado a lado + intro).",
+ "crudo": "crudo/crudo.mp4",
+ "fps": "crudo",
+ "palabras": "palabras/crudo.json",
+ "tramo": [
+  0,
+  30
+ ],
+ "sacar": [],
+ "pausa_max": 0.5,
+ "respiro": 0.3,
+ "saltos_crudo": "auto",
+ "_fps": "\"crudo\" = la salida a la cadencia del crudo (cortar.py). Nunca 30 fijo: 24 o 25 llevado a 30 repite cuadros y la cara va a tirones (Leandro 19/10/26)."
+}

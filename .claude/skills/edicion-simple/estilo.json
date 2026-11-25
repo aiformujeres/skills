@@ -1,0 +1,196 @@
+{
+ "nota": "Sistema 1 de UTN: edición simple de volumen al estilo 'Simple' de Tengo un Plan (referencias de Black en EDICION IA: instagram.com/p/Derj-u1R03h y /p/DereHqKRhzx). Vertical 9:16. Medidas en referencia/estilo.md.",
+ "creador": "Tengo un Plan, edición Simple (vertical, volumen)",
+ "armado": "2026-10-19",
+ "camara": {
+  "cara_medio": 0.22,
+  "cara_cerrado": 0.31,
+  "cara_y": 0.3,
+  "menton": 0.78,
+  "salto_min": 1.3,
+  "agrandar_max": 2.0,
+  "agrandar_fuente_max": 2.6,
+  "plano_max_s": 9.5,
+  "toma_min_s": 1.2,
+  "hueco_s": 0.2
+ },
+ "titulo": {
+  "px1_max": 110,
+  "px1_min": 44,
+  "px2_max": 190,
+  "px2_min": 90,
+  "ancho_max": 980,
+  "ancho_min": 560,
+  "y_centro": 1324,
+  "aire": 0.22,
+  "sombra": 0.45,
+  "dur_s": 3.8,
+  "min_s": 3.0,
+  "max_s": 4.5,
+  "fade_cuadros": 8
+ },
+ "subtitulo": {
+  "letra": "Montserrat 500",
+  "px": 40,
+  "peso": 500,
+  "y": 960,
+  "y_max": 1330,
+  "bajo_menton": 70,
+  "margen_x": 120,
+  "sombra": 0.6,
+  "antes_fin_titulo_s": 0.33
+ },
+ "marca": {
+  "defecto": "Manu Casaubon|Podcast",
+  "px": 50,
+  "alfa": 0.5,
+  "y": 1488
+ },
+ "placa": {
+  "dur_s": 3.8,
+  "desenfoque": 14,
+  "oscuro": 0.45,
+  "marca_y": 465,
+  "mini": [
+   788,
+   442
+  ],
+  "mini_xy": [
+   146,
+   622
+  ],
+  "mini_cara": 0.42,
+  "mini_cara_x": 0.72,
+  "mini_caja": "#FCBB26",
+  "flecha_desde": [
+   470,
+   1290
+  ],
+  "flecha_hasta": [
+   610,
+   1160
+  ],
+  "flecha_grosor": 9,
+  "gris": [
+   170,
+   170,
+   170
+  ],
+  "px": 58,
+  "texto": [
+   "Mirá ya el episodio",
+   "completo"
+  ],
+  "texto_y": 1366,
+  "paso": 72
+ },
+ "paleta": [
+  "#EF0000",
+  "#FFC400",
+  "#00B4FF",
+  "#FF6A00",
+  "#7CFF3D",
+  "#FF2E88"
+ ],
+ "cortes": {
+  "union_mediana_s": 0.12,
+  "union_max_s": 0.32,
+  "respiro_fin_idea_s": 0.24,
+  "uniones_parejas": true
+ },
+ "voz": {
+  "cadena": "highpass + compresor de edicion-franja, después nivelar a -14 (comun.nivelar)"
+ },
+ "sonoridad": {
+  "lufs": -14,
+  "pico_dbtp": -1.0
+ },
+ "musica": {
+  "lu_bajo_voz": 17.0,
+  "rango": [
+   14,
+   18
+  ],
+  "ducking_db": 4,
+  "mood_defecto": "calmo",
+  "placa_db": 3,
+  "placa_fade_s": 1.2,
+  "golpe": 0.6
+ },
+ "salida": {
+  "tam": "1080x1920",
+  "cps": "el de la fuente",
+  "color": "bt709 tv, look cálido de edicion-podcast-multicam",
+  "audio": "AAC 256k 48 kHz",
+  "celular": "720x1280, 2 Mbps"
+ },
+ "cambios": [
+  "19/10/26: la primera versión era horizontal 16:9 con caja negra; Leandro: 'nada que ver' con Tengo un Plan. Se rehízo vertical copiando la referencia.",
+  "Sin Remotion: render con PIL + ffmpeg como edicion-franja. Más liviano para volumen, cuida el tope de la Mac.",
+  "Cuadros por segundo de la fuente (23,976 en el podcast): no se inventan cuadros.",
+  "Planos medio/cerrado alternados por recorte digital (la referencia es multicámara real): el salto de escala hace que cada unión se lea como corte de cámara.",
+  "Miniatura de la placa armada sola con un cuadro del clip si no se pasa --miniatura (la referencia usa la del episodio de YouTube).",
+  "Marca 'Manu Casaubon Podcast' por defecto mientras no haya nombre del programa de UTN (--marca)."
+ ],
+ "compleja": {
+  "_que_es": "Nivel compleja (compleja.py). Medido en 3 reels de Tengo un Plan del 12-18/10/26: referencia/compleja.md",
+  "zoom": [
+   1.0,
+   1.3,
+   1.62
+  ],
+  "zoom_min_s": 1.6,
+  "tarjeta": {
+   "w": 900,
+   "h": 500,
+   "y": 955,
+   "radio": 46,
+   "borde_suave": 30,
+   "sub_y": 1290,
+   "abre": 0.62
+  },
+  "broll": {
+   "lineas_paso": 4,
+   "lineas_alfa": 0.16,
+   "empuje": 0.08,
+   "saturacion": 0.9,
+   "sub_px": 58,
+   "sub_peso": 700,
+   "sub_y": 980
+  },
+  "texto": {
+   "px": 58,
+   "y": 760,
+   "grande_px_max": 240,
+   "grande_ancho": 900,
+   "grande_y": 1050,
+   "grande_desde_s": 0.35,
+   "entra_s": 0.22,
+   "trazo_s": 0.3,
+   "oscuro": 0.3,
+   "desenfoque": 26
+  },
+  "fondo": {
+   "oscuro": 0.8
+  },
+  "luz_curva": [
+   0.95,
+   1.0,
+   0.85,
+   0.6,
+   0.35,
+   0.15
+  ],
+  "cola_s": 1.6,
+  "cola_oscuro": 0.32,
+  "cola_marca_y": 960,
+  "musica_lu": 14.5,
+  "sfx": {
+   "whoosh": 0.32,
+   "pop": 0.3,
+   "luz": 0.25,
+   "cierre": 0.45
+  },
+  "cambios_min_min": 30
+ }
+}

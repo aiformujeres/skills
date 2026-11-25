@@ -1,0 +1,29 @@
+{
+  "f0": 464,
+  "dur": 205,
+  "global": true,
+  "t": {"mapa": 464, "pin": [469, 488, 499], "conecta": 506, "mapaSale": 507, "golpe": 512, "rotulo": 517, "l1": 524, "l2": 536, "tituloSale": 548, "casillas": 552, "mitad": 573, "negocio": 591, "calSale": 599, "abierto": 603, "delegar": 614, "tareas": 620, "delegarSale": 633, "chips": [643, 646, 649, 652], "arco": 652, "expertos": 655, "salida": 662},
+  "efectos": [
+    {"en": "mapa", "sfx": "whoosh_aire", "db": -9},
+    {"en": "pin.0", "sfx": "nota_do", "db": -8},
+    {"en": "pin.1", "sfx": "pop_burbuja", "db": -20},
+    {"en": "pin.2", "sfx": "clic_burbuja", "db": -20},
+    {"en": "golpe", "sfx": "impacto_zoom", "db": -12},
+    {"en": "l1", "sfx": "nota_mi", "db": -6},
+    {"en": "casillas", "mas": 7, "sfx": "clic_select", "db": -21},
+    {"en": "casillas", "mas": 12, "sfx": "pop_burbuja", "db": -22},
+    {"en": "casillas", "mas": 17, "sfx": "clic_burbuja", "db": -21},
+    {"en": "casillas", "mas": 22, "sfx": "clic_select", "db": -22},
+    {"en": "casillas", "mas": 27, "sfx": "pop_burbuja", "db": -21},
+    {"en": "casillas", "mas": 33, "sfx": "clic_burbuja", "db": -22},
+    {"en": "negocio", "mas": 4, "sfx": "ding_logro", "db": -11},
+    {"en": "calSale", "mas": 1, "sfx": "whoosh_aire", "db": -14},
+    {"en": "delegar", "sfx": "impacto_grave", "db": -9.5},
+    {"en": "tareas", "sfx": "tecleo_celular", "db": -21},
+    {"en": "chips.0", "sfx": "nota_sol", "db": -9},
+    {"en": "chips.1", "sfx": "pop_burbuja", "db": -20},
+    {"en": "chips.2", "sfx": "clic_select", "db": -20},
+    {"en": "chips.3", "sfx": "pop_burbuja", "db": -21},
+    {"en": "expertos", "mas": 3, "sfx": "clic_check", "db": -20}
+  ]
+}

@@ -1,0 +1,142 @@
+{
+ "nota": "Valores de la base común (analizar-edicion/piezas/LISTA_COMUN.md). Cambiar uno solo si Loidi con escenas cae fuera del rango, y anotar en 'cambios' qué se midió y por qué.",
+ "creador": "Charla de podcast con escenas (Deh + Loidi)",
+ "armado": "2026-10-19",
+ "encuadre": {
+  "cara_alto": 0.21,
+  "cara_y": 0.29
+ },
+ "cortes": {
+  "union_mediana_s": 0.12,
+  "union_max_s": 0.32,
+  "respiro_fin_idea_s": 0.24,
+  "uniones_parejas": true
+ },
+ "voz": {
+  "cadena": "highpass 80, compresor 3:1 a -24 dB, loudnorm -14 / -1,5 / LRA 7"
+ },
+ "sonoridad": {
+  "lufs": -14,
+  "pico_dbtp": -1.0
+ },
+ "musica": {
+  "lu_bajo_voz": 15.8,
+  "rango": [
+   14,
+   18
+  ],
+  "ducking_db": 4,
+  "hook_con_musica": false
+ },
+ "efectos": {
+  "banco": "edicion-tiago/remotion/public/sfx",
+  "max_por_sonido": 5,
+  "mismo_cada_s": 10
+ },
+ "subtitulo": {
+  "letra": "Poppins 700",
+  "px": 56,
+  "max_palabras": 3,
+  "pausa_corte_s": 0.35,
+  "entra_cuadros": 2,
+  "color_clave": null,
+  "centro_y": 1005,
+  "color": "#F8F7F3",
+  "bloque_entero": true,
+  "nota": "como Deh: el bloque de hasta 3 palabras aparece entero y todo blanco (sin gris en la palabra que viene, sin palabra clave en color); el título va sin caja; el bloque corta también después de , . ? ! (no mezcla frases)"
+ },
+ "zona": {
+  "x": [
+   65,
+   1015
+  ],
+  "y": [
+   270,
+   1248
+  ],
+  "letra_min_px": 40
+ },
+ "salida": {
+  "cps": 30,
+  "color": "bt709 tv",
+  "audio": "AAC 256k",
+  "celular": "720x1280, tope 2 Mbps"
+ },
+ "cambios": [
+  {
+   "que": "encuadre cara 0,21 del alto, centro y 0,29",
+   "medido": "Deh (podcast): cara ~20 % del alto, centro y 560 (0,29); Loidi charla 17 %, 28 %",
+   "por_que": "la base (0,25/0,30) es de Manuel; además la fuente del podcast es un plano de 3/4 desde 4K: 0,21 pide menos aumento"
+  },
+  {
+   "que": "escenas: video antes que foto; foto solo real y con paneo lineal 64-145 px/s; nada de IA ni zoom lento",
+   "medido": "Loidi: 8 fotos IA quietas con paneo 64-145 px/s o zoom 1,7-2,2 %/s; Deh: 13 escenas de video (películas)",
+   "por_que": "Leandro ya descartó 'fotos de IA quietas con zoom lento' (control.md §10); pedido del coordinador 19/10/26. Las películas de Deh tienen derechos: se reemplazan por b-roll de Manu y video libre de Mixkit"
+  },
+  {
+   "que": "corte seco al entrar y salir la escena (fundido de 6 cuadros solo como opción: escenas.fundido_cuadros)",
+   "medido": "Deh: corte seco en 13 de 13",
+   "por_que": "la prueba con fundido (pedido de Manu) dio doble imagen en 4 uniones y una mancha rosa (juez1 7,5); choca con la regla de 1-2 cuadros de Leandro"
+  },
+  {
+   "que": "escena a lo ancho con franjas negras de 130 px arriba y abajo (1080 x 1660)",
+   "medido": "Deh: franjas 98-191 px arriba y 102-353 abajo, imagen 75-90 % del alto",
+   "por_que": "igual a la referencia; deja ver que es un inserto"
+  },
+  {
+   "que": "subtítulo centrado en y ~1005, 56 px",
+   "medido": "Deh: centro y 1005, alto 42-54 px",
+   "por_que": "mismo lugar que la referencia y debajo del mentón (barbilla 758)"
+  },
+  {
+   "que": "música 15,8 LU",
+   "medido": "Deh 14,5 LU; base 15,5",
+   "por_que": "a 15,5 el peor 10 % dio 9,8 (< 10): 15,8 deja todo en verde"
+  },
+  {
+   "que": "cara medida con Vision (scripts/base_vision.py) y corte desordenado resuelto con crudo en orden de salida",
+   "medido": "Haar frontal: Manu de 3/4 en 2 de 33 cuadros; Vision 33 de 33",
+   "por_que": "base.py no se toca (base común); el envoltorio reemplaza medir_cara y arma tmp/base_orden"
+  },
+  {
+   "que": "subtítulo de bloque entero, blanco #F8F7F3, sin gris ni color clave; título sin caja",
+   "medido": "Deh: el bloque aparece entero, todo blanco, sin animación por palabra (tira 3-5 s)",
+   "por_que": "juez1: el gris de la palabra que viene, el violeta y la caja no están en los originales"
+  },
+  {
+   "que": "contraste de la cámara 1,08",
+   "medido": "crudo SDR (bt709); juez1: podcast verdoso y chato contra los originales",
+   "por_que": "subir un poco el contraste sin tocar el color de la piel"
+  }
+ ],
+ "escenas": {
+  "prioridad": "video (b-roll propio o libre: Mixkit videoFree) > foto real con paneo lineal; nunca IA",
+  "dur_s": [
+   1.2,
+   3.0
+  ],
+  "por_minuto": [
+   8,
+   10
+  ],
+  "tope_pct": 45,
+  "tope_tramo_30s_pct": 45,
+  "ultimos_solo_cara_s": [
+   10,
+   15
+  ],
+  "entra": "primera palabra de la frase",
+  "fundido_cuadros": 0,
+  "franja_negra_px": 130,
+  "paneo_px_s": [
+   64,
+   145
+  ],
+  "subtitulo_encima": true,
+  "fundido_opcion": "0 = corte seco (por defecto, como Deh y Loidi y la regla de transiciones de 1-2 cuadros de Leandro). 6 = fundido al entrar y salir: solo si el cliente lo pide (Manu lo pidió en la prueba B; juez1 lo marcó como doble imagen, 19/10/26)"
+ },
+ "camara": {
+  "contraste": 1.08,
+  "nota": "filtro CSS contrast() sobre camara.mp4 (crudo SDR del podcast, plano verdoso y chato contra Deh; juez1 19/10/26). 1.0 = sin cambio"
+ }
+}

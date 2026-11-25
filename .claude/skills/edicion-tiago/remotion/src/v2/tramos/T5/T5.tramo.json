@@ -1,0 +1,163 @@
+{
+ "f0": 924,
+ "dur": 311,
+ "global": true,
+ "t": {
+  "tarjSale": 924,
+  "pil1": 924,
+  "pil1Sale": 946,
+  "reserva": 949,
+  "clic": 959,
+  "reservaSale": 968,
+  "logo1": 845,
+  "brillo1": 851,
+  "logo1Sale": 965,
+  "rotulo": 972,
+  "l1": 975,
+  "l2": 986,
+  "tituloSale": 998,
+  "pc": 1020,
+  "llamadas": [
+   1019,
+   1022
+  ],
+  "linea": 1034,
+  "conecta": 1050,
+  "llamadasSale": 1065,
+  "plan": 1065,
+  "filas": [
+   1074,
+   1091,
+   1108
+  ],
+  "planSale": 1122,
+  "aleja": 1127,
+  "golpe": 1131,
+  "logo2": 1131,
+  "brillo2": 1149,
+  "pil2": 1159,
+  "viaja": 1195,
+  "placa": 1194,
+  "lema": 1203,
+  "rotuloPlaca": 1211,
+  "ultimoCuadro": 1204
+ },
+ "efectos": [
+  {
+   "en": "pil1",
+   "sfx": "clic_select",
+   "db": -10
+  },
+  {
+   "en": "reserva",
+   "sfx": "whoosh_aire",
+   "db": -20
+  },
+  {
+   "en": "clic",
+   "sfx": "clic_burbuja",
+   "db": -18
+  },
+  {
+   "en": "clic",
+   "mas": 3,
+   "sfx": "ding_servicio",
+   "db": -21
+  },
+  {
+   "en": "l1",
+   "sfx": "nota_do",
+   "db": -7
+  },
+  {
+   "en": "l2",
+   "sfx": "pop_burbuja",
+   "db": -19
+  },
+  {
+   "en": "pc",
+   "mas": 1,
+   "sfx": "whoosh_rapido",
+   "db": -13
+  },
+  {
+   "en": "llamadas.1",
+   "mas": 2,
+   "sfx": "pop_duro",
+   "db": -21
+  },
+  {
+   "en": "linea",
+   "sfx": "brillo_whoosh",
+   "db": -20
+  },
+  {
+   "en": "conecta",
+   "sfx": "nota_sol",
+   "db": -9
+  },
+  {
+   "en": "plan",
+   "sfx": "whoosh_aire",
+   "db": -19
+  },
+  {
+   "en": "filas.0",
+   "mas": 3,
+   "sfx": "clic_select",
+   "db": -20
+  },
+  {
+   "en": "filas.1",
+   "mas": 2,
+   "sfx": "clic_check",
+   "db": -11
+  },
+  {
+   "en": "filas.2",
+   "mas": 3,
+   "sfx": "clic_burbuja",
+   "db": -19
+  },
+  {
+   "en": "golpe",
+   "sfx": "impacto_zoom",
+   "db": -10
+  },
+  {
+   "en": "logo2",
+   "sfx": "nota_do",
+   "db": -16
+  },
+  {
+   "en": "brillo2",
+   "sfx": "brillo",
+   "db": -19
+  },
+  {
+   "en": "pil2",
+   "sfx": "clic_select",
+   "db": -19
+  },
+  {
+   "en": "viaja",
+   "mas": 8,
+   "sfx": "impacto_grave",
+   "db": -3
+  },
+  {
+   "en": "rotuloPlaca",
+   "sfx": "tecleo_celular",
+   "db": -21
+  },
+  {
+   "en": "viaja",
+   "mas": 8,
+   "sfx": "sub_final",
+   "db": -8
+  }
+ ],
+ "_nota_vuelta7": "Vuelta 7 (crítica 48 v6, arreglo 4): impacto_grave de 1191 a -3 (la mezcla lo topa en -7: no cambia nada solo); sale la 2.a copia de -11 (la regla de golpes la bajaba a -21 con +3 semitonos: nunca sonó en fase). Sale riser_reverso de 1199: no sube, es un retumbe que cae (arranca fuerte y decae 2 s); atado a la entrada del rótulo tapaba la cola del boom y quedaba cortado al final (-25 dB en los últimos 0,1 s contra -30 sin él). El rótulo 'Agenda tu asesoría gratuita' + flecha entra en 1199 (antes 1194) con máscara de abajo en 5 cuadros (flecha 1 después), tecleo_celular lo sigue. PENDIENTE: el sub de 1191 (public/sfx/sub_final.wav, 55->45 Hz, 0,5 s) va en efectos_pendientes porque v2_mezcla_tramo.py solo lee .mp3 y pide la entrada en src/sonido_medidas.json (pico_s 0.006, pico_db -1.0); con eso, pasarlo a efectos: sube el grave del boom +5,6 dB (rms 30-120 Hz -18,5 -> -13,1) y lo deja como el golpe más fuerte. Hecho (orquestador): sub_final.mp3 + entrada en sonido_medidas.json; el sub pasó a efectos.",
+ "_nota": "vuelta 2: 7 golpes (-6..-13: clic_select pil1, nota_do, whoosh_rapido, nota_sol, clic_check, impacto_zoom, impacto_grave) + 12 sonidos chicos por acción a -18..-21 (agenda entra, clic, reservada, GRATUITA, 2.a llamada, línea, plan entra, tildes 1 y 3, brillo del logo, píldora 2, rótulo de la placa). Nunca dos iguales seguidos; la mezcla cambia el tono de los chicos repetidos. Vuelta 3: el brillo del logo pasa a \"SABER\" (q2, título de E25); el logo ya no vuelve en 1131, vuelve en la placa. Vuelta 5 (crítica 48): 1131 deja de ser salto: alejamiento de 8 cuadros (aleja 1127-1135) y el logo vuelve arriba de la cabeza en 1131 (logo2, nota_do chica bajo impacto_zoom), brillo en 'saber' (brillo2 1149); 'SI QUIERES SABER' sale (Persona no dice 'si quieres' hasta 1141 y no entra debajo del logo sin tapar la cara). Placa: impacto_grave doble (-7 tope de la mezcla + -11 en fase = +4,2 dB; 2.º agente vuelta 5: -13 daba +2 dB en graves de la mezcla). Llamadas desde 1019 (la 1.ª ya se ve en 1020). Vuelta 6 (crítica 48 v5, arreglo 6): el impacto_grave doble pasa de la entrada de la placa (1182) al aterrizaje del logo (viaja+8 = 1191), mismo nivel (-6 que la mezcla topa en -7, + -11 en fase); se suma riser_reverso -15 con pico en 1199 (suena desde 1191): cola de graves 30-120 Hz pareja hasta 1209 (el impacto_grave cae ~17 dB en 0,6 s). La música del final la baja el orquestador.",
+ "_nota_vuelta9": "Vuelta 9 (crítica 48 v8, arreglo 2): el cierre entero se corre +12 cuadros (placa 1182->1194, viaja 1183->1195, lema 1191->1203, rotuloPlaca 1199->1211). 'viendo' termina en 50,04-50,05 s (f1201,2: medido en voz.wav, fin de la energía sonora 80-400 Hz; palabras.json dice 50,22, pasado del fin del archivo): el logo aterriza y el boom + sub suenan en 1203 (viaja+8), 1,8 cuadros después. dur 286->311: el video termina en 1235 (32 cuadros = 1,33 s de placa después del boom); 1205-1234 repiten el 1204 bajo el desenfoque. Los efectos del final van atados con en/mas: se mueven solos (boom y sub 1203, tecleo 1211). Para el orquestador: DUR 1235 y musica_baja [1198, -4] en scripts/v2_sonido_total.py."
+}

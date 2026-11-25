@@ -1,0 +1,43 @@
+{
+  "_que_es": "Preferencias de Leandro que valen para cualquier estilo. En la tarjeta de control mandan sobre el rango del creador. Se agregan con aprender.py cuando una correccion se repite y el dice que vale siempre.",
+  "texto_fuera_zona_pct": {
+    "min": 0,
+    "max": 0,
+    "por": "todo dentro de x 65-1015, y 270-1248 con 20 px de tolerancia por la sombra (memoria zonas-seguras-meta-reels). Si el anuncio va tambien a Feed, arriba empieza en y 292"
+  },
+  "musica_bajo_voz_lu": {
+    "min": 12,
+    "max": 16,
+    "por": "musica + efectos bajo la voz, medido con el kit: la v4 aprobada del 06 ('quedo excelente') da 15,5 LU; los 13,5 aprobados el 30/09 se midieron con la musica sola mientras habla. A 7-10 le parecio fuerte (criterio-propio-medir-contra-referencia)"
+  },
+  "subtitulo_px": {
+    "min": 40,
+    "max": null,
+    "por": "letra minima 40 px (alto de la caja del OCR en 1080x1920, no el cuerpo de la letra); la columna YO del cliente no se leia en el celular"
+  },
+  "voz_lufs": {
+    "min": -15.5,
+    "max": -13.5,
+    "por": "voz separada; la v4 aprobada da -14,2. La mezcla final va en total_lufs"
+  },
+  "pausas350_min": {
+    "min": 0,
+    "max": 0,
+    "por": "fluido = uniones de ~0,12 s y 0 pausas de 350 ms (cortes-fluidos-uniones-parejas, 01/10); solo si el estilo las pide y el lo aprueba"
+  },
+  "total_lufs": {
+    "min": -15,
+    "max": -13,
+    "por": "entrega a -14 LUFS (v4 aprobada: -14,0); pico bajo -1 dBTP (edicion-clientea, edicion-heras)"
+  },
+  "silencio_muerto_min": {
+    "min": 0,
+    "max": 0,
+    "por": "la voz solo hace pausa con musica debajo: 'cuando dice 10 negocios se queda medio callado' (29/09)"
+  },
+  "brillo_final": {
+    "min": 0.05,
+    "max": null,
+    "por": "sin negro al final: parpadea cuando Reels lo repite (persona-tanda-vicente-2-analisis)"
+  }
+}

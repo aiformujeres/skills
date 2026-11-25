@@ -1,0 +1,120 @@
+{
+ "nota": "Valores de la base común (analizar-edicion/piezas/LISTA_COMUN.md). Cambiar uno solo si Laura Sofía Aristizábal cae fuera del rango, y anotar en 'cambios' qué se midió y por qué.",
+ "creador": "Laura Sofía Aristizábal",
+ "armado": "2026-10-19",
+ "encuadre": {
+  "cara_alto": 0.25,
+  "cara_y": 0.3
+ },
+ "cortes": {
+  "union_mediana_s": 0.12,
+  "union_max_s": 0.32,
+  "respiro_fin_idea_s": 0.24,
+  "uniones_parejas": true
+ },
+ "voz": {
+  "cadena": "highpass 80, compresor 3:1 a -24 dB, loudnorm -14 / -1,5 / LRA 7"
+ },
+ "sonoridad": {
+  "lufs": -14,
+  "pico_dbtp": -1.0
+ },
+ "musica": {
+  "lu_bajo_voz": 15.5,
+  "rango": [
+   14,
+   18
+  ],
+  "ducking_db": 4,
+  "hook_con_musica": false
+ },
+ "efectos": {
+  "banco": "edicion-tiago/remotion/public/sfx",
+  "max_por_sonido": 5,
+  "mismo_cada_s": 10
+ },
+ "subtitulo": {
+  "letra": "HelveticaNeue 700",
+  "px": 62,
+  "max_palabras": 1,
+  "top_px": 1006,
+  "entra_cuadros": 2,
+  "color": "#FFFFFF",
+  "sombra": true,
+  "sin_sub_en": [
+   "placa",
+   "logo",
+   "herramientas"
+  ]
+ },
+ "zona": {
+  "x": [
+   65,
+   1015
+  ],
+  "y": [
+   270,
+   1248
+  ],
+  "letra_min_px": 40
+ },
+ "salida": {
+  "cps": 30,
+  "color": "bt709 tv",
+  "audio": "AAC 256k",
+  "celular": "720x1280, tope 2 Mbps"
+ },
+ "cambios": [
+  {
+   "que": "subtitulo",
+   "de": "Poppins 58 px, 3 palabras",
+   "a": "HelveticaNeue Bold 62 px, 1 palabra, blanco",
+   "porque": "medido en 8 de 10 reels del formato A: una palabra, 56-71 px, entre el 52 y el 56 % del alto"
+  },
+  {
+   "que": "subtitulo sobre placas/logos/herramientas",
+   "a": "no sale",
+   "porque": "en los originales no hay subtitulo sobre placas; sobre fondo blanco no se lee (19/10/26)"
+  },
+  {
+   "que": "musica",
+   "de": "13,2 LU (Laura)",
+   "a": "15,5 LU",
+   "porque": "preferencia de Leandro (preferencias.json); hook mudo como Laura (27 LU)"
+  },
+  {
+   "que": "color de placa",
+   "de": "#9B0F00 (Laura)",
+   "a": "color de la marca",
+   "porque": "se copia la edicion, no la marca de la creadora"
+  },
+  {
+   "que": "render",
+   "a": "CONC=2 bash render.sh ...",
+   "porque": "con varios chats trabajando, concurrencia 2 (CLAUDE.md, tope 70 %)"
+  }
+ ],
+ "colores": {
+  "placa": "#F54764",
+  "blanco": "#FBFAF9",
+  "oscuro": "#11191D",
+  "acento": "#25D0C2",
+  "nota": "AI for Mujeres; para otro cliente, su color de marca. Laura usa #9B0F00"
+ },
+ "ritmo": {
+  "persona_frac": 0.38,
+  "rafaga": {
+   "cada_cuadros": 2,
+   "dur_s": [
+    0.5,
+    1.5
+   ],
+   "por_min": [
+    1,
+    3
+   ],
+   "en_hook": true
+  },
+  "plano_max_s": 3.75
+ }
+}

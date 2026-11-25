@@ -1,0 +1,161 @@
+{
+ "nota": "Valores de la base común (analizar-edicion/piezas/LISTA_COMUN.md). Cambiar uno solo si Podcast multicámara (Darle Forma, Tengo un Plan) cae fuera del rango, y anotar en 'cambios' qué se midió y por qué.",
+ "creador": "Podcast multicámara (formato A de Manu: Darle Forma, Tengo un Plan)",
+ "armado": "2026-10-19",
+ "encuadre": {
+  "tipo": "recortes del 4K por plano (plan.py)",
+  "alto_px": {
+   "general": 2160,
+   "medio": 1620,
+   "cerrado": 1440,
+   "primer": 1080
+  },
+  "cara_y": 0.35,
+  "aire_mira": {
+   "invitado": 0.55,
+   "conductores": 0.42
+  },
+  "techo_escala": 1.78
+ },
+ "cortes": {
+  "union_mediana_s": 0.12,
+  "union_max_s": 0.32,
+  "respiro_fin_idea_s": 0.24,
+  "uniones_parejas": true
+ },
+ "voz": {
+  "cadena": "highpass 80, compresor 3:1 a -24 dB, loudnorm -14 / -1,5 / LRA 7"
+ },
+ "sonoridad": {
+  "lufs": -14,
+  "pico_dbtp": -1.0
+ },
+ "musica": {
+  "lu_bajo_voz": 17.0,
+  "rango": [
+   14,
+   18
+  ],
+  "ducking_db": 4,
+  "hook_con_musica": false
+ },
+ "efectos": {
+  "banco": "edicion-tiago/remotion/public/sfx",
+  "max_por_sonido": 5,
+  "mismo_cada_s": 10,
+  "por_video": 1,
+  "donde": "destello a la placa (impacto_whoosh)"
+ },
+ "subtitulo": {
+  "letra": "Poppins 600",
+  "px": 56,
+  "max_palabras": 4,
+  "max_letras": 24,
+  "pausa_corte_s": 0.35,
+  "animacion": "ninguna (cambia en un cuadro)",
+  "color": "#FFFFFF sin color clave",
+  "y": "barbilla del plano + 0,28 cara + 20"
+ },
+ "zona": {
+  "x": [
+   65,
+   1015
+  ],
+  "y": [
+   270,
+   1248
+  ],
+  "letra_min_px": 40
+ },
+ "salida": {
+  "cps": 23.976,
+  "color": "bt709 tv",
+  "audio": "AAC 256k",
+  "celular": "720x1280, tope 2 Mbps"
+ },
+ "cambios": [
+  {
+   "que": "encuadre",
+   "de": "cara 0,25 / centro y 0,30 (un plano que sigue a una persona)",
+   "a": "un recorte del 4K por plano: general 2160, medio 1620, cerrado 1440, primer 1080; cara al 35 % del alto",
+   "por": "las dos referencias cortan entre 4-6 cámaras en quien habla; Darle Forma pone la cara en 32-35 % del alto; techo 1,78x para no ablandar el 4K"
+  },
+  {
+   "que": "subtitulo",
+   "de": "Poppins 700 58 px, 3 palabras, entra en 2 cuadros, palabras clave en color",
+   "a": "Poppins 600 56 px, hasta 4 palabras, sin animación ni color",
+   "por": "Darle Forma (3 palabras, cuerpo ~60 px) y Tengo un Plan (4 palabras, ~40 px): chico, blanco, sombra suave, sin caja ni animación; 56 respeta el mínimo de 40 de Leandro"
+  },
+  {
+   "que": "musica.lu_bajo_voz",
+   "de": 15.5,
+   "a": 17.0,
+   "por": "referencias 17,8 (Tengo un Plan) y 24,9 (Darle Forma) LU bajo la voz; 17 queda en el rango de control 14-18"
+  },
+  {
+   "que": "musica.entra",
+   "de": "después de la primera frase",
+   "a": "con el primer cambio de plano (1,75 s)",
+   "por": "las dos: hook sin música hasta el primer corte (2,9 s y 0,29 s)"
+  },
+  {
+   "que": "efectos",
+   "de": "hasta 5 por sonido",
+   "a": "1 por video: whoosh + golpe grave en el destello a la placa",
+   "por": "las dos referencias tienen un solo efecto confirmado con espectro, en la transición al cierre"
+  },
+  {
+   "que": "placa.dur_s",
+   "de": null,
+   "a": 2.5,
+   "por": "Tengo un Plan 3,8 s con miniatura de YouTube; sin miniatura, 2,5 s alcanzan para nombre + tesis"
+  },
+  {
+   "que": "cortes",
+   "de": "pausas 0,12 s",
+   "a": "igual (0,13 s, apretadas)",
+   "por": "las referencias conservan pausas (13-15/min) pero para anuncio manda la regla de Leandro (fluido); por eso hay más cortes por minuto (cada unión lleva cambio de plano)"
+  },
+  {
+   "que": "salida.cps",
+   "de": 30,
+   "a": 23.976,
+   "por": "los cps del crudo (control §9: render a los cps del crudo; 30 da tirones)"
+  },
+  "color: look + igualar cámaras (juez prueba 02: gris y lavado)",
+  "destello: 2 cuadros coral en el corte, no 8 cálidos con eco (se leía lavado)",
+  "enfasis: 1-2 palabras gigantes tipo NATY bajo el mentón"
+ ],
+ "placa": {
+  "dur_s": 2.5
+ },
+ "multicam": {
+  "personas": [
+   "verde",
+   "azul",
+   "manu"
+  ],
+  "cambio_escala_min": 1.3,
+  "escucha_s": [
+   1.4,
+   1.7
+  ],
+  "corte_antes_de_voz_cuadros": [
+   3,
+   8
+  ],
+  "plano_invitado_max_s": 11
+ },
+ "titulo": {
+  "lineas": 2,
+  "ancho_px": 720,
+  "color_fuerte": "#FF5A4E",
+  "sale": "fundido 8 cuadros al primer subtítulo"
+ },
+ "color": {
+  "look": "curves=master='0/0 0.08/0.04 0.3/0.36 0.6/0.7 0.85/0.93 1/1',colorbalance=rs=0.01:gs=-0.01:rm=0.025:gm=-0.04:bm=-0.015,eq=saturation=1.2",
+  "por_que": "Prueba 02 (19/10/26), juez 7: 'gris y lavado' contra Darle Forma y Tengo un Plan. Curva S suave (negros a 0,04, medios +0,06, altas a 0,93), piel menos verde (gm -0,04) y algo más cálida, saturación x1,2. Medido (piel dentro de la cara de Vision): render final: R/B 1,57->2,07 (ref 1,95-2,60), G/R 0,72->0,57 (ref 0,55-0,59), sat piel 0,36->0,52 (ref 0,52-0,63), contraste 0,17->0,23 (ref 0,16-0,22), p5 0,09->0,04 (ref 0,04-0,08), p95 0,56->0,66 (ref 0,61-0,69), sat cuadro 0,23->0,38 (ref 0,35-0,49). Más fuerte (saturation 1,3 o bm -0,035) da R/B 2,6-2,8: piel naranja.",
+  "camaras": "Por video, en <T>/podcast-multicam/color.json: {\"camaras\": [{\"desde\": s_crudo, \"hasta\": s_crudo, \"vf\": \"...\", \"nombre\": \"...\"}]}. Se aplica ANTES del look a los cuadros del crudo en ese rango. El 4K ya viene editado con varias cámaras de color distinto: igualar cada una a la cámara principal (piel y pared) mirando hojas de primeros planos de la misma persona en las dos cámaras.",
+  "medir": "scripts/medir_piel.py <video|carpeta> <carpeta_trabajo> [paso] [t1] [vf]"
+ }
+}
